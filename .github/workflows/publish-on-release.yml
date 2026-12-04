@@ -1,0 +1,44 @@
+name: Publish when an app is released
+
+on:
+  schedule:
+    # Every 30 minutes, off the top of the hour (the busiest cron minutes).
+    - cron: '13,43 * * * *'
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - run: python3 scripts/publish_on_release.py
+
+      - name: Rebuild the contact file and screenshots after a release
+        run: |
+          if [ -f .released ]; then
+            pip install --quiet pillow
+            python3 scripts/make_vcard.py
+            python3 scripts/update_screenshots.py
+            rm .released
+          fi
+
+      - name: Commit and push if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "Nothing to publish"
+          else
+            git commit -m "Publish pages for a released app"
+            git pull --rebase
+            git push
+          fi

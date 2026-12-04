@@ -16,6 +16,7 @@ APPS = {
     '6778179121': 'Clock Rings',
     '6790443097': 'Merit',
     '6792591069': 'Orbit',
+    '6837552897': 'Waveline',
 }
 
 SHELVES = [  # (shelf key in the page data, name used in the json)

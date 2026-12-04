@@ -1,0 +1,28 @@
+{
+  "app_id": "6837552897",
+  "require_device": "iPhone",
+  "files": ["products/waveline.html"],
+  "blog": {
+    "file": "blog/waveline-on-app-store.html",
+    "slug": "waveline-on-app-store",
+    "title": "Waveline is on the App Store",
+    "summary": "A remote control for your software-defined radio on iPhone, iPad, Mac, Apple Watch, Apple TV and CarPlay. Free to try."
+  },
+  "replacements": [
+    {
+      "file": "index.html",
+      "old": "<p class=\"app-meta\">Coming soon &middot; iPhone, iPad, Apple TV &amp; Apple Watch</p>",
+      "new": "<p class=\"app-meta\">Free to try &middot; iPhone, iPad, Mac, Apple TV &amp; Apple Watch</p>"
+    },
+    {
+      "file": "scripts/make_vcard.py",
+      "old": "('Waveline (Coming soon)', 'https://ericrogerstechnology.com/products/waveline.html'),",
+      "new": "('Waveline (App Store)', 'https://apps.apple.com/app/id6837552897'),"
+    },
+    {
+      "file": "card/index.html",
+      "old": "eric-rogers.vcf?v=6\"",
+      "new": "eric-rogers.vcf?v=7\""
+    }
+  ]
+}

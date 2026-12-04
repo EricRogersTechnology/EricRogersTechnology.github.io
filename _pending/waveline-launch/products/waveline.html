@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Waveline — Eric Rogers Technology</title>
+  <meta name="description" content="Waveline is a remote control for your SDR on iPhone, iPad, Mac, Apple Watch, Apple TV and CarPlay: tune, listen, scan, decode and record, at home or away.">
+  <meta name="theme-color" id="theme-color-meta" content="#ffffff">
+  <script>
+    (function () {
+      try {
+        var stored = localStorage.getItem('theme');
+        var isDark = stored ? stored === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches;
+        if (stored === 'light' || stored === 'dark') {
+          document.documentElement.setAttribute('data-theme', stored);
+        }
+        document.getElementById('theme-color-meta').setAttribute('content', isDark ? '#000000' : '#ffffff');
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=2">
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16.png?v=2">
+  <link rel="icon" href="/favicon.ico?v=2" sizes="any">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&display=swap">
+  <link rel="stylesheet" href="/style.css?v=11">
+  <link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet">
+</head>
+<body>
+
+  <nav class="topbar" id="topbar" aria-label="Primary">
+    <div class="container topbar-inner">
+      <a href="/" class="topbar-brand">
+        <img class="topbar-logo logo-dark" src="/ert-logo-dark.png" alt="Eric Rogers Technology">
+        <img class="topbar-logo logo-light" src="/ert-logo-light.png" alt="Eric Rogers Technology">
+      </a>
+
+      <button class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="topbar-links" aria-label="Toggle menu">
+        <span class="burger"></span>
+      </button>
+
+      <div class="topbar-links" id="topbar-links">
+        <a href="/#services">Services</a>
+        <a href="/#products">Products</a>
+        <a href="/ClockRings.html">Clock Rings</a>
+        <a href="/Merit.html">Merit</a>
+        <a href="/Orbit.html">Orbit</a>
+        <a href="/Waveline.html">Waveline</a>
+        <a href="/#youtube">YouTube</a>
+        <a href="/blog/">Blog</a>
+        <a href="/contact/">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="page-hero">
+    <div class="container">
+      <img class="app-icon-lg" src="/waveline-icon.png" alt="Waveline app icon">
+      <h1>Waveline</h1>
+      <p class="page-meta">Free to try &middot; A remote control for your SDR on iPhone, iPad, Mac, Apple Watch &amp; Apple TV</p>
+      <p class="subtext">
+        Your SDR, anywhere. Waveline puts your software-defined radio in your pocket: tune, listen,
+        scan, decode and record from iPhone, iPad, Mac, Apple Watch, Apple TV and CarPlay, at home
+        or away.
+      </p>
+      <a class="button" href="https://apps.apple.com/app/id6837552897" target="_blank" rel="noopener">View on the App Store</a>
+    </div>
+  </header>
+
+  <div class="container back-link-row">
+    <a class="back-link" href="/#products">&larr; Back to Products</a>
+  </div>
+
+  <main class="post-body">
+
+    <h2>Screenshots</h2>
+    <div class="shots" data-shots="6837552897" data-store="https://apps.apple.com/app/id6837552897">
+      <p class="shots-fallback"><a href="https://apps.apple.com/app/id6837552897" target="_blank" rel="noopener">See the Waveline screenshots on the App Store</a></p>
+    </div>
+
+    <h2>What you need</h2>
+    <p>
+      Waveline is a remote control for software-defined radio receivers. It contains no radio and
+      can&rsquo;t receive anything on its own. It connects in one of two ways:
+    </p>
+    <ul>
+      <li><strong>Straight to an SDRplay nRSP-ST</strong> &mdash; firmware 1.0.23 or later, on your network. No computer needed, encrypted, using the radio&rsquo;s own login</li>
+      <li><strong>Through SDRconnect</strong> &mdash; the app or the headless server on a Mac, PC or Raspberry Pi running an SDRplay receiver such as the nRSP-ST, RSPdx or RSP1B</li>
+      <li><strong>Find on This Network</strong> &mdash; locates receivers and SDRconnect for you, so there are no IP addresses to type</li>
+      <li><strong>Away from home</strong> &mdash; works over a private VPN such as Tailscale, with one saved entry for home and away</li>
+    </ul>
+
+    <p>
+      No radio yet? <strong>Demo Mode</strong> simulates a receiver with weather stations, repeaters
+      and a Morse beacon. You can also listen to <strong>public receivers</strong> that owners share online,
+      or to internet radio stations from around the world.
+    </p>
+
+    <h2>Tune and listen</h2>
+    <ul>
+      <li><strong>Frequency and dial</strong> &mdash; a big readout, smooth tuning dial, step sizes, band presets, keypad entry and recent stations</li>
+      <li><strong>Spectrum and waterfall</strong> &mdash; with a band-plan strip: pinch to zoom, drag to pan, tap a signal to tune it</li>
+      <li><strong>Every common mode</strong> &mdash; AM, SAM, USB, LSB, CW, narrow FM and broadcast FM, with bandwidth, RF gain, AGC, antenna and squelch, plus FM station names and song text (RDS)</li>
+      <li><strong>Audio that keeps going</strong> &mdash; low latency, in the background, on the Lock Screen and in the Dynamic Island</li>
+      <li><strong>Listening tools</strong> &mdash; rewind the last 2 minutes, a sleep timer, noise reduction, notch filter, bass and treble, and a leveler</li>
+      <li><strong>Quick Tune</strong> &mdash; up to ten programmable buttons on the main screen, in sets you can switch and edit</li>
+      <li><strong>View Modes and Identify Signal</strong> &mdash; save layouts, switch them by band, and get suggestions for what you&rsquo;re hearing</li>
+    </ul>
+
+    <h2>Memories and scanning</h2>
+    <ul>
+      <li><strong>Memories and banks</strong> &mdash; icons, favorites, and your own order or A to Z</li>
+      <li><strong>Bank Library</strong> &mdash; 16 ready-made US banks, from NOAA weather and airband to marine, ham calling channels and time stations</li>
+      <li><strong>Find Local Channels</strong> &mdash; search the bands where you are and save the local stations as banks</li>
+      <li><strong>Bring your lists</strong> &mdash; import from CHIRP, RadioReference, SDR++, SDR# or CSV, then export, share and print a channel book</li>
+      <li><strong>Scanner</strong> &mdash; memories, banks or Quick Tune, with priority channel, skip, hit log, Spectrum Assist, alerts and optional recording of every hit</li>
+      <li><strong>Emergency &amp; Prepper</strong> &mdash; channels to listen to in an emergency, with ready-made banks</li>
+    </ul>
+
+    <h2>Decode and record</h2>
+    <ul>
+      <li><strong>Digital decoders</strong> &mdash; FT8, APRS, POCSAG pagers, RTTY, NAVTEX, ACARS, SSTV pictures and weather fax</li>
+      <li><strong>CW decoder</strong> &mdash; finds the tone and speed for you</li>
+      <li><strong>Tones</strong> &mdash; see CTCSS, DCS and DTMF</li>
+      <li><strong>Live Transcript</strong> &mdash; speech to text on your device</li>
+      <li><strong>Recording</strong> &mdash; record what you hear, on a schedule or whenever the squelch opens, then share or save to Files</li>
+    </ul>
+
+    <h2>Logbook and awards</h2>
+    <ul>
+      <li><strong>Log what you hear and work</strong> &mdash; signal reports, QSLs, and POTA and SOTA references</li>
+      <li><strong>Awards progress</strong> &mdash; DXCC, Worked All States, continents and zones, VUCC, grids, parks and summits</li>
+      <li><strong>Contests and reports</strong> &mdash; serials, dupe checks and Cabrillo export, with reports as PDF, CSV and ADIF, and ADIF import</li>
+    </ul>
+
+    <h2>On the air</h2>
+    <ul>
+      <li><strong>Station Clock</strong> &mdash; world map with the gray line, DX path, clocks, Sun and Moon, ID timer and layouts you can arrange</li>
+      <li><strong>US weather</strong> &mdash; current temperature, forecast and alerts from the National Weather Service</li>
+      <li><strong>What&rsquo;s on now</strong> &mdash; the shortwave schedule and Parks on the Air activator spots</li>
+      <li><strong>Satellites</strong> &mdash; passes with Doppler tuning, sky charts and pass alerts</li>
+      <li><strong>Conditions and events</strong> &mdash; HF band conditions, space weather, NCDXF beacons, contests and a calendar</li>
+      <li><strong>Alarms</strong> &mdash; wake to radio sounds or your own CW message</li>
+    </ul>
+
+    <h2>Learn</h2>
+    <ul>
+      <li><strong>License study</strong> &mdash; Technician, General and Extra flash cards, practice and timed exams, a privileges chart and hands-free Listen Mode</li>
+      <li><strong>Practice</strong> &mdash; CW lessons and Q-code flash cards</li>
+      <li><strong>Library and news</strong> &mdash; a Ham Radio Library with Read Aloud, My Library for your own files, and news headlines</li>
+      <li><strong>My Gear</strong> &mdash; your equipment, serial numbers and what you paid</li>
+    </ul>
+
+    <h2>Everywhere you need it</h2>
+    <ul>
+      <li><strong>iPhone and iPad</strong> &mdash; a large-waterfall iPad layout, keyboard shortcuts, and scroll-wheel or game-controller tuning</li>
+      <li><strong>Mac</strong> &mdash; its own windows for spectrum, Station Clock, decoders and internet radio, plus Mac widgets</li>
+      <li><strong>Apple Watch</strong> &mdash; a remote: turn the Digital Crown to tune, pick a memory or start a scan</li>
+      <li><strong>Apple TV</strong> &mdash; a big-screen listening post with spectrum and waterfall, Station Clock, What&rsquo;s On and POTA spots</li>
+      <li><strong>CarPlay</strong> &mdash; Quick Tune, Memories, Scan and Radios, with steering-wheel buttons that step through memories</li>
+      <li><strong>Siri, widgets and controls</strong> &mdash; say &ldquo;Waveline briefing&rdquo; or &ldquo;Waveline weather&rdquo;, plus widgets, Live Activities and Control Center</li>
+      <li><strong>Make it yours</strong> &mdash; Light, Dark and a red Night mode that protects night vision, with accent colors and waterfall palettes</li>
+      <li><strong>Accessible, in two languages</strong> &mdash; VoiceOver labels and Dynamic Type, in English and Spanish (Mexico)</li>
+      <li><strong>Backup and sync</strong> &mdash; one file backs up everything, and iCloud syncs memories, logbook, Quick Tune sets and the look</li>
+    </ul>
+
+    <h2>Free vs. Waveline Plus</h2>
+    <p>
+      Waveline is free to try on a real radio. Most features need Waveline Plus.
+    </p>
+
+    <div class="cards">
+      <div class="card">
+        <h3>Free</h3>
+        <p>Enough to try it.</p>
+        <ul>
+          <li>Connect, Demo Mode, tune, listen, spectrum, waterfall and signal meter</li>
+          <li>Up to 20 memories in one bank, and scanning that bank</li>
+          <li>One Quick Tune row and three glances</li>
+          <li>Logbook up to 25 entries</li>
+          <li>Station Clock map, gray line, clocks, Sun and Moon</li>
+          <li>Shortwave schedule, POTA spots, band plan, Q-codes and Help</li>
+          <li>Red Night mode, always free for safety</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>Waveline Plus</h3>
+        <p>Everything else.</p>
+        <ul>
+          <li>Unlimited memories and banks, the Bank Library, import, export and iCloud sync</li>
+          <li>Advanced scanning, all decoders, Live Transcript and recording</li>
+          <li>Satellites, the full logbook, awards and statistics</li>
+          <li>The full Station Clock, View Modes and themes</li>
+          <li>More glances and Quick Tune rows, Study practice exams</li>
+          <li>Widgets, Live Activities, Siri and Shortcuts</li>
+          <li>The Mac, Apple Watch, Apple TV and CarPlay apps</li>
+        </ul>
+      </div>
+
+    </div>
+
+    <p style="margin-top: 24px;">
+      Waveline Plus is <strong>$4.99 a month, $29.99 a year with a one-week free trial, or $99.99 once for lifetime</strong>.
+      One purchase covers iPhone, iPad, Mac and Apple TV, with Family Sharing, and there&rsquo;s an optional tip jar.
+      Nothing you save is deleted if Plus lapses; past the free limits it becomes read-only.
+    </p>
+
+    <h2>Good to know</h2>
+    <ul>
+      <li><strong>Needs a receiver</strong> &mdash; an nRSP-ST on your network, or an SDRplay receiver with SDRconnect on a computer. RTL-SDR and other receivers aren&rsquo;t supported</li>
+      <li><strong>Listen only</strong> &mdash; no transmitting and no transceiver rig control</li>
+      <li><strong>Digital voice</strong> &mdash; DMR, P25, D-STAR, C4FM and NXDN can be tuned but not decoded</li>
+      <li><strong>Recordings are audio</strong> &mdash; no IQ recording, and scheduled recordings run while Waveline is open or playing in the background</li>
+      <li><strong>Weather</strong> &mdash; weather and alerts are for the US only</li>
+      <li><strong>Watch, TV and CarPlay</strong> &mdash; they are remotes and companions; the iPhone, iPad or Mac does the connecting</li>
+    </ul>
+
+    <h2 class="beta-callout">Get Waveline on the App Store</h2>
+    <div class="beta-callout">
+      <p>Scan with your iPhone or iPad camera to download Waveline. On the App Store it is listed as Waveline Shack.</p>
+      <a class="qr-themed" href="https://apps.apple.com/app/id6837552897" target="_blank" rel="noopener" aria-label="Download Waveline on the App Store">
+        <img class="qr-light" src="/products/qr/waveline-appstore-light.png" alt="QR code: Download Waveline on the App Store" width="200" height="200">
+        <img class="qr-dark" src="/products/qr/waveline-appstore-dark.png" alt="" width="200" height="200">
+      </a>
+      <p>
+        <a class="button" href="https://apps.apple.com/app/id6837552897" target="_blank" rel="noopener">View on the App Store</a>
+      </p>
+    </div>
+
+    <h2 class="beta-callout">Try the next update early</h2>
+    <div class="beta-callout">
+      <p>
+        Beta builds go out on TestFlight before they reach the App Store &mdash; new
+        features first, in exchange for the occasional rough edge.
+      </p>
+      <a class="qr-themed" href="https://testflight.apple.com/join/XXnuqdwC" target="_blank" rel="noopener" aria-label="Join the Waveline TestFlight beta">
+        <img class="qr-light" src="/products/qr/waveline-testflight-light.png" alt="QR code: Join the Waveline TestFlight beta" width="200" height="200">
+        <img class="qr-dark" src="/products/qr/waveline-testflight-dark.png" alt="" width="200" height="200">
+      </a>
+      <p>
+        <a class="button secondary" href="https://testflight.apple.com/join/XXnuqdwC" target="_blank" rel="noopener">Join the TestFlight Beta</a>
+      </p>
+    </div>
+
+    <h2>Privacy</h2>
+    <p>
+      No account, no ads, no analytics, no tracking. Nothing is sent to the developer. Your data stays on
+      your device, your own network and your own iCloud. Features that need public data, such as space
+      weather, forecasts and satellite orbits, download it when you use them.
+    </p>
+    <p>
+      <a class="button secondary" href="https://ericrogerstechnology.com/Waveline/PRIVACY.html">Privacy Policy</a>
+      <a class="button secondary" href="https://ericrogerstechnology.com/Waveline/SUPPORT.html">Support &amp; Setup</a>
+    </p>
+
+    <p style="text-align: center; font-size: 0.9em; opacity: 0.75;">
+      Waveline is an independent app and is not affiliated with or endorsed by SDRplay. SDRplay, nRSP-ST and SDRconnect are trademarks of their owners.
+    </p>
+
+    <p style="text-align: center;">
+      <a class="button" href="https://apps.apple.com/app/id6837552897" target="_blank" rel="noopener">View on the App Store</a>
+    </p>
+
+  </main>
+
+  <footer id="contact">
+    <div class="container">
+      <div class="social-row">
+        <a class="social-icon" href="https://github.com/EricRogersTechnology" target="_blank" rel="noopener" aria-label="GitHub" title="GitHub">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.79-.25.79-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.88-1.36-3.88-1.36-.52-1.34-1.28-1.7-1.28-1.7-1.04-.72.08-.7.08-.7 1.15.08 1.76 1.19 1.76 1.19 1.03 1.75 2.69 1.25 3.34.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.04 0 0 .97-.31 3.18 1.18a11 11 0 0 1 5.79 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.58.24 2.75.12 3.04.74.81 1.18 1.83 1.18 3.09 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.05.78 2.12 0 1.53-.01 2.76-.01 3.14 0 .3.21.66.79.55A10.52 10.52 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+        </a>
+        <a class="social-icon" href="https://www.youtube.com/@EricRogersTechnology" target="_blank" rel="noopener" aria-label="YouTube" title="YouTube">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M23.5 6.5s-.23-1.64-.94-2.36c-.9-.95-1.9-.95-2.36-1.01C16.9 2.8 12 2.8 12 2.8h-.01s-4.9 0-8.2.33c-.46.06-1.46.06-2.36 1.01C.72 4.86.5 6.5.5 6.5S.27 8.42.27 10.34v1.8c0 1.92.23 3.84.23 3.84s.23 1.64.93 2.36c.9.95 2.08.92 2.6 1.02 1.9.19 8.02.32 8.02.32s4.9-.01 8.2-.33c.46-.06 1.46-.06 2.36-1.01.71-.72.94-2.36.94-2.36s.23-1.92.23-3.84v-1.8c0-1.92-.23-3.84-.23-3.84ZM9.6 14.6V7.9l6.2 3.36-6.2 3.35Z"/></svg>
+        </a>
+        <a class="social-icon" href="https://facebook.com/EricRogersTechnology" target="_blank" rel="noopener" aria-label="Facebook – Eric Rogers Technology" title="Facebook – Eric Rogers Technology">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.07C24 5.68 18.63.5 12 .5S0 5.68 0 12.07c0 5.78 4.39 10.57 10.13 11.43v-8.09H7.08v-3.34h3.05V9.41c0-2.99 1.79-4.65 4.53-4.65 1.31 0 2.68.23 2.68.23v2.92h-1.51c-1.49 0-1.95.92-1.95 1.86v2.24h3.32l-.53 3.34h-2.79v8.09C19.61 22.64 24 17.85 24 12.07Z"/></svg>
+        </a>
+        <a class="social-icon" href="https://x.com/EricRRogers" target="_blank" rel="noopener" aria-label="X (Twitter)" title="X (Twitter)">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.66l-5.22-6.83-5.97 6.83H1.66l7.73-8.84L1.24 2.25h6.83l4.72 6.24 5.45-6.24Zm-1.16 17.52h1.83L7.02 4.13H5.06l12.02 15.64Z"/></svg>
+        </a>
+        <a class="social-icon" href="mailto:Eric@EricRogersTechnology.com?subject=Message%20from%20EricRogersTechnology.com" aria-label="Email" title="Eric@EricRogersTechnology.com">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="1.5" y="4.5" width="21" height="15" rx="2"/><path d="m2.5 6 9.5 7 9.5-7"/></svg>
+        </a>
+        <a class="social-icon" href="tel:+12602074335" aria-label="Phone" title="260.207.4335">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.4c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.4 0 .8-.2 1L6.6 10.8Z"/></svg>
+        </a>
+        <a class="social-icon" href="https://calendly.com/rogerse/ts" target="_blank" rel="noopener" aria-label="Book on Calendly" title="Book on Calendly">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2.5" y="4" width="19" height="18" rx="2"/><path d="M2.5 9.5h19M7.5 2v4M16.5 2v4"/></svg>
+        </a>
+        <a class="social-icon" href="https://instagram.com/EricRogersPhotography" target="_blank" rel="noopener" aria-label="Instagram – Eric Rogers Photography" title="Instagram – Eric Rogers Photography">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4.5"/><circle cx="17.8" cy="6.2" r="1.1" fill="currentColor" stroke="none"/></svg>
+        </a>
+        <a class="social-icon" href="https://facebook.com/EricRogersPhotography" target="_blank" rel="noopener" aria-label="Facebook – Eric Rogers Photography" title="Facebook – Eric Rogers Photography">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.07C24 5.68 18.63.5 12 .5S0 5.68 0 12.07c0 5.78 4.39 10.57 10.13 11.43v-8.09H7.08v-3.34h3.05V9.41c0-2.99 1.79-4.65 4.53-4.65 1.31 0 2.68.23 2.68.23v2.92h-1.51c-1.49 0-1.95.92-1.95 1.86v2.24h3.32l-.53 3.34h-2.79v8.09C19.61 22.64 24 17.85 24 12.07Z"/></svg>
+        </a>
+        <a class="social-icon" href="http://ericrogersphotography.com" target="_blank" rel="noopener" aria-label="Eric Rogers Photography website" title="EricRogersPhotography.com">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="m14.31 8 5.74 9.94M9.69 8h11.48M7.38 12l5.74-9.94M9.69 16 3.95 6.06M14.31 16H2.83m13.79-4-5.74 9.94"/></svg>
+        </a>
+        <a class="social-icon" href="/card/" aria-label="Digital business card" title="Digital business card">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2.5"/><circle cx="8.5" cy="11" r="2"/><path d="M5.5 16c.6-1.6 1.7-2.4 3-2.4s2.4.8 3 2.4M14.5 10h4M14.5 13.5h3"/></svg>
+        </a>
+
+        <span class="social-divider" aria-hidden="true"></span>
+
+        <button class="social-icon theme-toggle" id="theme-toggle" type="button" aria-label="Toggle dark mode">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 3a9 9 0 0 0 0 18Z" fill="currentColor"/></svg>
+        </button>
+      </div>
+
+      <p class="copyright">&copy; 2026 Eric Rogers Technology</p>
+      <p class="copyright">Privacy-friendly analytics &mdash; no cookies, no personal data.</p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var toggle = document.getElementById('menu-toggle');
+      var links = document.getElementById('topbar-links');
+      if (!toggle || !links) return;
+
+      toggle.addEventListener('click', function () {
+        var isOpen = links.classList.toggle('is-open');
+        toggle.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      });
+
+      links.querySelectorAll('a').forEach(function (link) {
+        link.addEventListener('click', function () {
+          links.classList.remove('is-open');
+          toggle.setAttribute('aria-expanded', 'false');
+        });
+      });
+    })();
+
+    (function () {
+      var root = document.documentElement;
+      var toggle = document.getElementById('theme-toggle');
+      var meta = document.getElementById('theme-color-meta');
+      if (!toggle) return;
+
+      function effectiveTheme() {
+        var explicit = root.getAttribute('data-theme');
+        if (explicit === 'light' || explicit === 'dark') return explicit;
+        return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      }
+
+      function sync() {
+        var theme = effectiveTheme();
+        toggle.setAttribute('aria-label', theme === 'dark' ? 'Switch to light mode' : 'Switch to dark mode');
+        if (meta) meta.setAttribute('content', theme === 'dark' ? '#000000' : '#ffffff');
+      }
+
+      sync();
+
+      toggle.addEventListener('click', function () {
+        var next = effectiveTheme() === 'dark' ? 'light' : 'dark';
+        root.setAttribute('data-theme', next);
+        try {
+          localStorage.setItem('theme', next);
+        } catch (e) {}
+        sync();
+      });
+
+      window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', sync);
+    })();
+  </script>
+
+  <!-- Calendly badge widget begin -->
+  <script src="https://assets.calendly.com/assets/external/widget.js" type="text/javascript" async></script>
+  <script type="text/javascript">
+    window.onload = function() {
+      Calendly.initBadgeWidget({ url: 'https://calendly.com/rogerse/ts', text: 'Schedule your next Tech Support Session', color: '#0069ff', textColor: '#ffffff', branding: true });
+    }
+  </script>
+  <!-- Calendly badge widget end -->
+  <script src="/products/screenshots.js?v=3" defer></script>
+  <script data-goatcounter="https://ericrogerstechnology.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
