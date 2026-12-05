@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Waveline — Eric Rogers Technology</title>
-  <meta name="description" content="Waveline is a remote control for your SDRplay nRSP-ST on iPhone, iPad, Apple Watch, and Apple TV — tune, listen, scan, record, and decode, from anywhere.">
+  <meta name="description" content="Waveline is a remote control for your SDR on iPhone, iPad, Mac, Apple Watch, Apple TV and CarPlay: tune, listen, scan, decode and record, at home or away.">
   <meta name="theme-color" id="theme-color-meta" content="#ffffff">
   <script>
     (function () {
@@ -59,13 +59,13 @@
     <div class="container">
       <img class="app-icon-lg" src="/waveline-icon.png" alt="Waveline app icon">
       <h1>Waveline</h1>
-      <p class="page-meta">Coming soon · A remote control for your software-defined radio on iPhone, iPad, Apple Watch &amp; Apple TV</p>
+      <p class="page-meta">Free to try &middot; A remote control for your SDR on iPhone, iPad, Mac, Apple Watch &amp; Apple TV</p>
       <p class="subtext">
-        Waveline puts your nRSP-ST networked receiver in your pocket. Connect to the computer
-        running SDRconnect, then tune, listen, scan, record, and decode — from the couch,
-        the yard, or anywhere at all over a private VPN like Tailscale.
+        Your SDR, anywhere. Waveline puts your software-defined radio in your pocket: tune, listen,
+        scan, decode and record from iPhone, iPad, Mac, Apple Watch, Apple TV and CarPlay, at home
+        or away.
       </p>
-      <a class="button" href="https://testflight.apple.com/join/XXnuqdwC" target="_blank" rel="noopener">Join the TestFlight Beta</a>
+      <a class="button" href="https://apps.apple.com/app/id6837552897" target="_blank" rel="noopener">View on the App Store</a>
     </div>
   </header>
 
@@ -76,133 +76,165 @@
   <main class="post-body">
 
     <h2>Screenshots</h2>
-    <!-- Waveline isn't on the App Store yet, so these are stored on the site. Once it has an App Store ID,
-         swap this block for <div class="shots" data-shots="APP_ID" data-store="https://apps.apple.com/app/idAPP_ID">
-         like the other product pages, and screenshots.js will keep it in step with the store. -->
-    <div class="shots" id="waveline-shots">
-      <div class="shots-tabs">
-        <button type="button" data-key="iphone" aria-pressed="true">iPhone</button>
-        <button type="button" data-key="ipad" aria-pressed="false">iPad</button>
-      </div>
-      <div class="shots-row" data-key="iphone" role="region" aria-label="iPhone screenshots">
-        <img src="/products/waveline/iphone-01-tuner.jpg" alt="Tuner with frequency, S-meter, spectrum and band plan" style="height: 420px; width: 193px;" loading="eager" decoding="async">
-        <img src="/products/waveline/iphone-02-memories.jpg" alt="Memories with banks from the Bank Library" style="height: 420px; width: 193px;" loading="eager" decoding="async">
-        <img src="/products/waveline/iphone-03-scan.jpg" alt="Scanning, stopped on an active NOAA weather channel" style="height: 420px; width: 193px;" loading="lazy" decoding="async">
-        <img src="/products/waveline/iphone-04-cw.jpg" alt="CW decoder reading Morse code" style="height: 420px; width: 193px;" loading="lazy" decoding="async">
-        <img src="/products/waveline/iphone-05-night.jpg" alt="Red Night mode" style="height: 420px; width: 193px;" loading="lazy" decoding="async">
-      </div>
-      <div class="shots-row" data-key="ipad" role="region" aria-label="iPad screenshots" style="display: none;">
-        <img src="/products/waveline/ipad-01-tuner.jpg" alt="iPad tuner with a large waterfall" style="height: 380px; width: 285px;" loading="lazy" decoding="async">
-        <img src="/products/waveline/ipad-02-memories.jpg" alt="iPad memories" style="height: 380px; width: 285px;" loading="lazy" decoding="async">
-        <img src="/products/waveline/ipad-03-scan.jpg" alt="iPad scanning" style="height: 380px; width: 285px;" loading="lazy" decoding="async">
-        <img src="/products/waveline/ipad-04-night.jpg" alt="iPad in Night mode" style="height: 380px; width: 285px;" loading="lazy" decoding="async">
-      </div>
+    <div class="shots" data-shots="6837552897" data-store="https://apps.apple.com/app/id6837552897">
+      <p class="shots-fallback"><a href="https://apps.apple.com/app/id6837552897" target="_blank" rel="noopener">See the Waveline screenshots on the App Store</a></p>
     </div>
-    <script>
-      (function () {
-        var box = document.getElementById('waveline-shots');
-        if (!box) return;
-        box.querySelectorAll('.shots-tabs button').forEach(function (b) {
-          b.addEventListener('click', function () {
-            box.querySelectorAll('.shots-tabs button').forEach(function (x) {
-              x.setAttribute('aria-pressed', x === b ? 'true' : 'false');
-            });
-            box.querySelectorAll('.shots-row').forEach(function (row) {
-              row.style.display = row.dataset.key === b.dataset.key ? '' : 'none';
-            });
-          });
-        });
-      })();
-    </script>
 
-    <h2>How it works</h2>
+    <h2>What you need</h2>
     <p>
-      SDRplay's nRSP-ST is a receiver that lives on your network. SDRconnect — the app or the
-      headless version — runs on a Mac, PC, or Raspberry Pi and talks to it. Waveline connects
-      to that computer and becomes the radio in your hand: a big frequency readout, a live
-      spectrum and waterfall, and every control you'd reach for, with the audio streaming
-      straight to your iPhone, AirPods, or car. Nothing is opened to the internet; away from
-      home, a private VPN like Tailscale gets you back in.
+      Waveline is a remote control for software-defined radio receivers. It contains no radio and
+      can&rsquo;t receive anything on its own. It connects in one of two ways:
+    </p>
+    <ul>
+      <li><strong>Straight to an SDRplay nRSP-ST</strong> &mdash; firmware 1.0.23 or later, on your network. No computer needed, encrypted, using the radio&rsquo;s own login</li>
+      <li><strong>Through SDRconnect</strong> &mdash; the app or the headless server on a Mac, PC or Raspberry Pi running an SDRplay receiver such as the nRSP-ST, RSPdx or RSP1B</li>
+      <li><strong>Find on This Network</strong> &mdash; locates receivers and SDRconnect for you, so there are no IP addresses to type</li>
+      <li><strong>Away from home</strong> &mdash; works over a private VPN such as Tailscale, with one saved entry for home and away</li>
+    </ul>
+
+    <p>
+      No radio yet? <strong>Demo Mode</strong> simulates a receiver with weather stations, repeaters
+      and a Morse beacon. You can also listen to <strong>public receivers</strong> that owners share online,
+      or to internet radio stations from around the world.
     </p>
 
-    <h2>Tune</h2>
+    <h2>Tune and listen</h2>
     <ul>
-      <li><strong>Frequency, dial &amp; presets</strong> — a big, clear readout with a smooth tuning dial, step sizes, and band presets; every mode: AM, SAM, USB, LSB, CW, narrow FM, and broadcast FM</li>
-      <li><strong>Spectrum &amp; waterfall</strong> — tap a signal to tune to it, pinch to zoom, drag to look along the band, with peak hold and averaging</li>
-      <li><strong>Band plan</strong> — colored strips show which band you're looking at: ham, broadcast, aviation, marine, CB, and more</li>
-      <li><strong>Always centered</strong> — Waveline keeps the frequency you're on away from the edges of the span, where reception falls off</li>
-      <li><strong>S-meter</strong> — readings from S0 to S9+60, with a two-minute signal history</li>
-      <li><strong>Receiver controls</strong> — bandwidth, RF gain, AGC, antenna, squelch, noise reduction, and FM stereo with station names (RDS)</li>
+      <li><strong>Frequency and dial</strong> &mdash; a big readout, smooth tuning dial, step sizes, band presets, keypad entry and recent stations</li>
+      <li><strong>Spectrum and waterfall</strong> &mdash; with a band-plan strip: pinch to zoom, drag to pan, tap a signal to tune it</li>
+      <li><strong>Every common mode</strong> &mdash; AM, SAM, USB, LSB, CW, narrow FM and broadcast FM, with bandwidth, RF gain, AGC, antenna and squelch, plus FM station names and song text (RDS)</li>
+      <li><strong>Audio that keeps going</strong> &mdash; low latency, in the background, on the Lock Screen and in the Dynamic Island</li>
+      <li><strong>Listening tools</strong> &mdash; rewind the last 2 minutes, a sleep timer, noise reduction, notch filter, bass and treble, and a leveler</li>
+      <li><strong>Quick Tune</strong> &mdash; up to ten programmable buttons on the main screen, in sets you can switch and edit</li>
+      <li><strong>View Modes and Identify Signal</strong> &mdash; save layouts, switch them by band, and get suggestions for what you&rsquo;re hearing</li>
     </ul>
 
-    <h2>Memories &amp; scanning</h2>
+    <h2>Memories and scanning</h2>
     <ul>
-      <li><strong>Banks &amp; favorites</strong> — save channels with a tap, star the ones you love, and sort each bank your own way</li>
-      <li><strong>Bank Library</strong> — ready-made banks to pick from: NOAA Weather, aviation, marine, ham calling frequencies, FRS/GMRS, MURS, CB, shortwave bands, satellites, and more</li>
-      <li><strong>Bring your lists</strong> — import from CHIRP, RadioReference, SDR++, SDR#, or your radio's programming software; share channels as text or a CSV</li>
-      <li><strong>Scan</strong> — a bank, your favorites, or a frequency range, with a priority channel, a hit log, and Spectrum Assist, which checks nearby channels straight from the spectrum without retuning</li>
-      <li><strong>Backup &amp; Restore</strong> — one file holds your memories, radios, logbook, and settings, plus private iCloud sync for memories</li>
+      <li><strong>Memories and banks</strong> &mdash; icons, favorites, and your own order or A to Z</li>
+      <li><strong>Bank Library</strong> &mdash; 16 ready-made US banks, from NOAA weather and airband to marine, ham calling channels and time stations</li>
+      <li><strong>Find Local Channels</strong> &mdash; search the bands where you are and save the local stations as banks</li>
+      <li><strong>Bring your lists</strong> &mdash; import from CHIRP, RadioReference, SDR++, SDR# or CSV, then export, share and print a channel book</li>
+      <li><strong>Scanner</strong> &mdash; memories, banks or Quick Tune, with priority channel, skip, hit log, Spectrum Assist, alerts and optional recording of every hit</li>
+      <li><strong>Emergency &amp; Prepper</strong> &mdash; channels to listen to in an emergency, with ready-made banks</li>
     </ul>
 
-    <h2>Listen, record &amp; log</h2>
+    <h2>Decode and record</h2>
     <ul>
-      <li><strong>Low-latency audio</strong> that keeps playing in the background, with Lock Screen controls</li>
-      <li><strong>Record</strong> what you hear, automatically whenever the squelch opens, or on a schedule</li>
-      <li><strong>Audio tools</strong> — a notch filter that finds an annoying whistle for you, bass and treble, and a leveler for loud and quiet stations</li>
-      <li><strong>Logbook</strong> — log a station with one tap (time, frequency, mode, and signal filled in), then export it for a spreadsheet or your ham logging program (ADIF)</li>
+      <li><strong>Digital decoders</strong> &mdash; FT8, APRS, POCSAG pagers, RTTY, NAVTEX, ACARS, SSTV pictures and weather fax</li>
+      <li><strong>CW decoder</strong> &mdash; finds the tone and speed for you</li>
+      <li><strong>Tones</strong> &mdash; see CTCSS, DCS and DTMF</li>
+      <li><strong>Live Transcript</strong> &mdash; speech to text on your device</li>
+      <li><strong>Recording</strong> &mdash; record what you hear, on a schedule or whenever the squelch opens, then share or save to Files</li>
     </ul>
 
-    <h2>Decode</h2>
+    <h2>Logbook and awards</h2>
     <ul>
-      <li><strong>Live Transcript</strong> — voice traffic turned into text with Apple's speech recognition</li>
-      <li><strong>CW decoder</strong> — finds the Morse tone and speed for you, and stays quiet on plain noise</li>
-      <li><strong>Digital modes</strong> — APRS and packet, pagers (POCSAG), RTTY, NAVTEX, ACARS, SSTV pictures, and weather fax, all decoded right on your device</li>
-      <li><strong>Tones</strong> — see the CTCSS tone, DCS code, or DTMF digits a repeater or radio is using</li>
+      <li><strong>Log what you hear and work</strong> &mdash; signal reports, QSLs, and POTA and SOTA references</li>
+      <li><strong>Awards progress</strong> &mdash; DXCC, Worked All States, continents and zones, VUCC, grids, parks and summits</li>
+      <li><strong>Contests and reports</strong> &mdash; serials, dupe checks and Cabrillo export, with reports as PDF, CSV and ADIF, and ADIF import</li>
     </ul>
 
-    <h2>What's on</h2>
+    <h2>On the air</h2>
     <ul>
-      <li><strong>Shortwave schedule</strong> — who's on the frequency you're tuned to right now, and everything on the air by band, from the EiBi schedule</li>
-      <li><strong>Band conditions</strong> — HF band ratings and solar data at a glance</li>
-      <li><strong>Satellites</strong> — when the International Space Station and other ham satellites pass over you, and one tap to listen with the Doppler shift corrected automatically</li>
-      <li><strong>Public receivers</strong> — a list of nRSP-ST receivers their owners share with everyone, with live status</li>
+      <li><strong>Station Clock</strong> &mdash; world map with the gray line, DX path, clocks, Sun and Moon, ID timer and layouts you can arrange</li>
+      <li><strong>US weather</strong> &mdash; current temperature, forecast and alerts from the National Weather Service</li>
+      <li><strong>What&rsquo;s on now</strong> &mdash; the shortwave schedule and Parks on the Air activator spots</li>
+      <li><strong>Satellites</strong> &mdash; passes with Doppler tuning, sky charts and pass alerts</li>
+      <li><strong>Conditions and events</strong> &mdash; HF band conditions, space weather, NCDXF beacons, contests and a calendar</li>
+      <li><strong>Alarms</strong> &mdash; wake to radio sounds or your own CW message</li>
+    </ul>
+
+    <h2>Learn</h2>
+    <ul>
+      <li><strong>License study</strong> &mdash; Technician, General and Extra flash cards, practice and timed exams, a privileges chart and hands-free Listen Mode</li>
+      <li><strong>Practice</strong> &mdash; CW lessons and Q-code flash cards</li>
+      <li><strong>Library and news</strong> &mdash; a Ham Radio Library with Read Aloud, My Library for your own files, and news headlines</li>
+      <li><strong>My Gear</strong> &mdash; your equipment, serial numbers and what you paid</li>
     </ul>
 
     <h2>Everywhere you need it</h2>
     <ul>
-      <li><strong>iPhone, iPhone Duo &amp; iPad</strong> — a two-column layout with a big waterfall on iPad and unfolded iPhone Duo, plus keyboard shortcuts and scroll-wheel tuning</li>
-      <li><strong>Apple Watch</strong> — a remote for the iPhone app: turn the Digital Crown to tune, pick a memory, scan your favorites</li>
-      <li><strong>Apple TV</strong> — a big-screen listening post with spectrum and waterfall</li>
-      <li><strong>Siri, Shortcuts, widgets &amp; Control Center</strong> — "Listen with Waveline", "Scan with Waveline", and one-tap Listen, Scan, and Stop</li>
-      <li><strong>Make it yours</strong> — Light, Dark, and a red Night mode that protects your night vision; accent colors, waterfall palettes, and a main screen you arrange</li>
-      <li><strong>Accessible</strong> — VoiceOver, larger text, Reduce Motion, and colors that meet contrast guidelines</li>
-      <li><strong>CarPlay</strong> — planned</li>
+      <li><strong>iPhone and iPad</strong> &mdash; a large-waterfall iPad layout, keyboard shortcuts, and scroll-wheel or game-controller tuning</li>
+      <li><strong>Mac</strong> &mdash; its own windows for spectrum, Station Clock, decoders and internet radio, plus Mac widgets</li>
+      <li><strong>Apple Watch</strong> &mdash; a remote: turn the Digital Crown to tune, pick a memory or start a scan</li>
+      <li><strong>Apple TV</strong> &mdash; a big-screen listening post with spectrum and waterfall, Station Clock, What&rsquo;s On and POTA spots</li>
+      <li><strong>CarPlay</strong> &mdash; Quick Tune, Memories, Scan and Radios, with steering-wheel buttons that step through memories</li>
+      <li><strong>Siri, widgets and controls</strong> &mdash; say &ldquo;Waveline briefing&rdquo; or &ldquo;Waveline weather&rdquo;, plus widgets, Live Activities and Control Center</li>
+      <li><strong>Make it yours</strong> &mdash; Light, Dark and a red Night mode that protects night vision, with accent colors and waterfall palettes</li>
+      <li><strong>Accessible, in two languages</strong> &mdash; VoiceOver labels and Dynamic Type, in English and Spanish (Mexico)</li>
+      <li><strong>Backup and sync</strong> &mdash; one file backs up everything, and iCloud syncs memories, logbook, Quick Tune sets and the look</li>
     </ul>
 
-    <h2>Try it first</h2>
+    <h2>Free vs. Waveline Plus</h2>
     <p>
-      Demo Mode simulates a receiver with weather stations, repeaters, and a Morse beacon,
-      so you can explore everything before connecting your own radio.
+      Waveline is free to try on a real radio. Most features need Waveline Plus.
     </p>
 
-    <h2>What you need</h2>
-    <p>
-      Waveline is a remote control. It needs an SDRplay receiver such as the nRSP-ST and a
-      computer on your network (Mac, Windows, Linux, or Raspberry Pi) running SDRconnect with
-      its WebSocket API turned on. Waveline doesn't contain a radio and can't receive anything
-      on its own. Digital voice (DMR, P25, D-STAR, C4FM) can be tuned but not decoded.
-    </p>
-    <p>
-      No accounts, no ads, and no tracking — Waveline talks to the computer you connect it
-      to, plus a few public data sources only when you open the feature that uses them. See the
-      <a href="https://ericrogerstechnology.com/Waveline/PRIVACY.html">privacy policy</a>.
+    <div class="cards">
+      <div class="card">
+        <h3>Free</h3>
+        <p>Enough to try it.</p>
+        <ul>
+          <li>Connect, Demo Mode, tune, listen, spectrum, waterfall and signal meter</li>
+          <li>Up to 20 memories in one bank, and scanning that bank</li>
+          <li>One Quick Tune row and three glances</li>
+          <li>Logbook up to 25 entries</li>
+          <li>Station Clock map, gray line, clocks, Sun and Moon</li>
+          <li>Shortwave schedule, POTA spots, band plan, Q-codes and Help</li>
+          <li>Red Night mode, always free for safety</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h3>Waveline Plus</h3>
+        <p>Everything else.</p>
+        <ul>
+          <li>Unlimited memories and banks, the Bank Library, import, export and iCloud sync</li>
+          <li>Advanced scanning, all decoders, Live Transcript and recording</li>
+          <li>Satellites, the full logbook, awards and statistics</li>
+          <li>The full Station Clock, View Modes and themes</li>
+          <li>More glances and Quick Tune rows, Study practice exams</li>
+          <li>Widgets, Live Activities, Siri and Shortcuts</li>
+          <li>The Mac, Apple Watch, Apple TV and CarPlay apps</li>
+        </ul>
+      </div>
+
+    </div>
+
+    <p style="margin-top: 24px;">
+      Waveline Plus is <strong>$4.99 a month, $29.99 a year with a one-week free trial, or $99.99 once for lifetime</strong>.
+      One purchase covers iPhone, iPad, Mac and Apple TV, with Family Sharing, and there&rsquo;s an optional tip jar.
+      Nothing you save is deleted if Plus lapses; past the free limits it becomes read-only.
     </p>
 
-    <h2 class="beta-callout">Try it early</h2>
+    <h2>Good to know</h2>
+    <ul>
+      <li><strong>Needs a receiver</strong> &mdash; an nRSP-ST on your network, or an SDRplay receiver with SDRconnect on a computer. RTL-SDR and other receivers aren&rsquo;t supported</li>
+      <li><strong>Listen only</strong> &mdash; no transmitting and no transceiver rig control</li>
+      <li><strong>Digital voice</strong> &mdash; DMR, P25, D-STAR, C4FM and NXDN can be tuned but not decoded</li>
+      <li><strong>Recordings are audio</strong> &mdash; no IQ recording, and scheduled recordings run while Waveline is open or playing in the background</li>
+      <li><strong>Weather</strong> &mdash; weather and alerts are for the US only</li>
+      <li><strong>Watch, TV and CarPlay</strong> &mdash; they are remotes and companions; the iPhone, iPad or Mac does the connecting</li>
+    </ul>
+
+    <h2 class="beta-callout">Get Waveline on the App Store</h2>
+    <div class="beta-callout">
+      <p>Scan with your iPhone or iPad camera to download Waveline. On the App Store it is listed as Waveline Shack.</p>
+      <a class="qr-themed" href="https://apps.apple.com/app/id6837552897" target="_blank" rel="noopener" aria-label="Download Waveline on the App Store">
+        <img class="qr-light" src="/products/qr/waveline-appstore-light.png" alt="QR code: Download Waveline on the App Store" width="200" height="200">
+        <img class="qr-dark" src="/products/qr/waveline-appstore-dark.png" alt="" width="200" height="200">
+      </a>
+      <p>
+        <a class="button" href="https://apps.apple.com/app/id6837552897" target="_blank" rel="noopener">View on the App Store</a>
+      </p>
+    </div>
+
+    <h2 class="beta-callout">Try the next update early</h2>
     <div class="beta-callout">
       <p>
-        Waveline is in testing now. Beta builds go out on TestFlight before they reach the
-        App Store &mdash; new features first, in exchange for the occasional rough edge.
+        Beta builds go out on TestFlight before they reach the App Store &mdash; new
+        features first, in exchange for the occasional rough edge.
       </p>
       <a class="qr-themed" href="https://testflight.apple.com/join/XXnuqdwC" target="_blank" rel="noopener" aria-label="Join the Waveline TestFlight beta">
         <img class="qr-light" src="/products/qr/waveline-testflight-light.png" alt="QR code: Join the Waveline TestFlight beta" width="200" height="200">
@@ -211,18 +243,25 @@
       <p>
         <a class="button secondary" href="https://testflight.apple.com/join/XXnuqdwC" target="_blank" rel="noopener">Join the TestFlight Beta</a>
       </p>
-      <p>
-        Questions?
-      </p>
-      <p>
-        <a class="button secondary" href="mailto:Eric@EricRogersTechnology.com?subject=Waveline">Email Eric</a>
-        <a class="button secondary" href="https://ericrogerstechnology.com/Waveline/SUPPORT.html">Support &amp; Setup</a>
-      </p>
     </div>
 
+    <h2>Privacy</h2>
+    <p>
+      No account, no ads, no analytics, no tracking. Nothing is sent to the developer. Your data stays on
+      your device, your own network and your own iCloud. Features that need public data, such as space
+      weather, forecasts and satellite orbits, download it when you use them.
+    </p>
+    <p>
+      <a class="button secondary" href="https://ericrogerstechnology.com/Waveline/PRIVACY.html">Privacy Policy</a>
+      <a class="button secondary" href="https://ericrogerstechnology.com/Waveline/SUPPORT.html">Support &amp; Setup</a>
+    </p>
+
     <p style="text-align: center; font-size: 0.9em; opacity: 0.75;">
-      Waveline is an independent app and is not affiliated with or endorsed by SDRplay.
-      SDRplay, nRSP-ST, and SDRconnect are trademarks of their owners.
+      Waveline is an independent app and is not affiliated with or endorsed by SDRplay. SDRplay, nRSP-ST and SDRconnect are trademarks of their owners.
+    </p>
+
+    <p style="text-align: center;">
+      <a class="button" href="https://apps.apple.com/app/id6837552897" target="_blank" rel="noopener">View on the App Store</a>
     </p>
 
   </main>
@@ -336,6 +375,7 @@
     }
   </script>
   <!-- Calendly badge widget end -->
+  <script src="/products/screenshots.js?v=3" defer></script>
   <script data-goatcounter="https://ericrogerstechnology.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
