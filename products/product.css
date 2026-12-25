@@ -1,0 +1,239 @@
+/* App product pages (/products/*.html). Loaded after /style.css. */
+
+:root {
+  --hairline: color-mix(in srgb, var(--text) 18%, transparent);
+}
+
+.product-page section {
+  scroll-margin-top: 120px;
+}
+
+/* Jump links, pinned under the top bar */
+.page-nav {
+  position: sticky;
+  top: 53px;
+  z-index: 90;
+  background: var(--bg);
+  border-bottom: 1px solid var(--hairline);
+}
+
+.page-nav .container {
+  display: flex;
+  justify-content: center;
+  gap: 28px;
+  overflow-x: auto;
+}
+
+.page-nav a {
+  flex: 0 0 auto;
+  padding: 12px 0;
+  color: var(--text-dim);
+  text-decoration: none;
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+.page-nav a:hover {
+  color: var(--accent);
+}
+
+.product-body {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 40px 20px 64px;
+}
+
+.product-body section + section {
+  margin-top: 64px;
+}
+
+.product-body h2 {
+  font-size: 1.5rem;
+  line-height: 1.25;
+  margin: 0 0 8px;
+  text-align: left;
+  text-wrap: balance;
+}
+
+.product-body .lede {
+  color: var(--text-dim);
+  max-width: 65ch;
+  margin: 0 0 24px;
+}
+
+.product-body .shots {
+  margin-top: 20px;
+}
+
+/* Five device tabs don't fit one line on a phone */
+.product-body .shots-tabs {
+  flex-wrap: wrap;
+}
+
+.product-body .shots-tabs button {
+  white-space: nowrap;
+}
+
+/* What's new */
+.news-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 28px 40px;
+}
+
+.news-grid h3 {
+  margin: 0 0 4px;
+  font-size: 1.05rem;
+}
+
+.news-grid p {
+  margin: 0;
+  color: var(--text-dim);
+  line-height: 1.6;
+}
+
+/* Features: one line each, open for the detail */
+.feature {
+  border-top: 1px solid var(--hairline);
+}
+
+.feature:last-of-type {
+  border-bottom: 1px solid var(--hairline);
+}
+
+.feature summary {
+  position: relative;
+  display: block;
+  padding: 16px 44px 16px 0;
+  cursor: pointer;
+  list-style: none;
+}
+
+.feature summary::-webkit-details-marker {
+  display: none;
+}
+
+.feature summary h3 {
+  margin: 0;
+  font-size: 1.05rem;
+}
+
+.feature summary span {
+  display: block;
+  color: var(--text-dim);
+}
+
+.feature summary::after {
+  content: "";
+  position: absolute;
+  right: 10px;
+  top: 50%;
+  width: 9px;
+  height: 9px;
+  margin-top: -7px;
+  border-right: 2px solid var(--text-dim);
+  border-bottom: 2px solid var(--text-dim);
+  transform: rotate(45deg);
+}
+
+.feature[open] summary::after {
+  margin-top: -2px;
+  transform: rotate(-135deg);
+}
+
+.feature summary:hover h3 {
+  color: var(--accent);
+}
+
+.product-page a:focus-visible,
+.product-page button:focus-visible,
+.feature summary:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+.feature-detail {
+  max-width: 68ch;
+  padding: 0 0 12px;
+}
+
+.product-body p,
+.product-body li {
+  line-height: 1.65;
+}
+
+.feature-detail p,
+.feature-detail ul {
+  margin: 0 0 16px;
+}
+
+.product-body ul {
+  padding-left: 1.2em;
+}
+
+.product-body li {
+  margin-bottom: 6px;
+}
+
+.product-body .cards {
+  grid-template-columns: repeat(2, 1fr);
+  margin-top: 24px;
+}
+
+.product-body .card p {
+  margin: 0 0 12px;
+}
+
+.product-body .card ul {
+  margin: 0;
+}
+
+/* Download */
+.get-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  margin-top: 24px;
+}
+
+.get-grid .card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.get-grid .card .qr-themed {
+  margin: auto 0 20px;
+}
+
+.product-body .fine-print {
+  color: var(--text-dim);
+  font-size: 0.9rem;
+}
+
+@media (max-width: 700px) {
+  .page-nav .container {
+    justify-content: space-between;
+    gap: 12px;
+  }
+
+  .page-nav a {
+    font-size: 0.875rem;
+  }
+
+  .news-grid,
+  .product-body .cards,
+  .get-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .news-grid {
+    gap: 22px;
+  }
+
+  .product-body section + section {
+    margin-top: 48px;
+  }
+}
