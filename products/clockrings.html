@@ -26,9 +26,10 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&display=swap">
   <link rel="stylesheet" href="/style.css?v=11">
+  <link rel="stylesheet" href="/products/product.css?v=1">
   <link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet">
 </head>
-<body>
+<body class="product-page">
 
   <nav class="topbar" id="topbar" aria-label="Primary">
     <div class="container topbar-inner">
@@ -69,232 +70,396 @@
     </div>
   </header>
 
+  <nav class="page-nav" aria-label="On this page">
+    <div class="container">
+      <a href="#screenshots">Screenshots</a>
+      <a href="#whats-new">What&rsquo;s new</a>
+      <a href="#features">Features</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#download">Get it</a>
+    </div>
+  </nav>
+
   <div class="container back-link-row">
     <a class="back-link" href="/#products">&larr; Back to Products</a>
   </div>
 
-  <main class="post-body">
+  <main class="product-body">
 
-    <h2>Screenshots</h2>
-    <div class="shots" data-shots="6778179121" data-store="https://apps.apple.com/app/id6778179121">
-      <p class="shots-fallback"><a href="https://apps.apple.com/app/id6778179121" target="_blank" rel="noopener">See the Clock Rings screenshots on the App Store</a></p>
-    </div>
+    <section id="screenshots">
+      <h2>Screenshots</h2>
+      <div class="shots" data-shots="6778179121" data-store="https://apps.apple.com/app/id6778179121">
+        <p class="shots-fallback"><a href="https://apps.apple.com/app/id6778179121" target="_blank" rel="noopener">See the Clock Rings screenshots on the App Store</a></p>
+      </div>
+    </section>
 
+    <section id="whats-new">
+      <h2>What&rsquo;s new</h2>
+      <p class="lede">Highlights from the November and December 2026 updates.</p>
+      <div class="news-grid">
+        <div>
+          <h3>Retirement page</h3>
+          <p>Get a recommended retirement date with the reasons behind it, a plain guide to how USPS retirement works, and a planner for using up your leave.</p>
+        </div>
+        <div>
+          <h3>Best Days Off</h3>
+          <p>Finds the leave days that turn a holiday into a long weekend. Tap one to plan it.</p>
+        </div>
+        <div>
+          <h3>Insights</h3>
+          <p>Charts for your hours, overtime, punch times, days worked, and leave, over any date range.</p>
+        </div>
+        <div>
+          <h3>Paycheck Check</h3>
+          <p>On payday, see whether your pay matches the hours you worked and, if it's short, by how much.</p>
+        </div>
+        <div>
+          <h3>Should I Take the Overtime?</h3>
+          <p>See the added pay, your estimated take-home, and when penalty begins before you say yes.</p>
+        </div>
+        <div>
+          <h3>Year in Review</h3>
+          <p>Your tours, hours, overtime, and leave on one card, ready to share.</p>
+        </div>
+      </div>
+    </section>
 
-    <h2>What it does</h2>
-    <p>
-      Clock Rings shows your shift at a glance, in decimal <em>and</em> standard time at once.
-      Punch your whole day — clock in/out, lunch, breaks — in one tap, then see your hours
-      broken down by Day, Week, Pay Period, Month, or Year. Pick the clock face that fits
-      you — analog rings, digital, or a compact icon — always showing both time formats
-      together, and always moving: digits roll, rings sweep, and the Flip face really flips.
-    </p>
+    <section id="features">
+      <h2>Everything it does</h2>
+      <p class="lede">Tap any line for the details.</p>
+      <details class="feature">
+        <summary><h3>Your shift at a glance</h3><span>Decimal and standard time together, on the clock face you like.</span></summary>
+        <div class="feature-detail">
+        <p>
+          Clock Rings shows your shift at a glance, in decimal <em>and</em> standard time at once.
+          Punch your whole day — clock in/out, lunch, breaks — in one tap, then see your hours
+          broken down by Day, Week, Pay Period, Month, or Year. Pick the clock face that fits
+          you — analog rings, digital, or a compact icon — always showing both time formats
+          together, and always moving: digits roll, rings sweep, and the Flip face really flips.
+        </p>
+        </div>
+      </details>
+      <details class="feature">
+        <summary><h3>On autopilot</h3><span>Auto Clock Rings punches your scheduled tour for you.</span></summary>
+        <div class="feature-detail">
+        <p>
+          Auto Clock Rings punches your tour for you — Begin Tour, Out and In for lunch, End
+          Tour — right at the times your Work Schedule says you're on the clock. You can still
+          punch manually any time you need to; autopilot just has your back on an ordinary day.
+          It catches up any missed punches at their scheduled times, and Recent Activity
+          (Settings &rsaquo; Work Schedule) shows exactly what it did and why.
+        </p>
+        </div>
+      </details>
+      <details class="feature">
+        <summary><h3>Insights</h3><span>See where your hours actually go.</span></summary>
+        <div class="feature-detail">
+        <p>
+          Insights, inside your Timecard, replaces the old Reports screen. See hours by day,
+          weekly overtime against your limits, when you clock in and out with late starts marked,
+          a calendar of days worked, and the leave you've used. View it by Day, Week, Pay Period,
+          Month, Quarter, Year, or any date range, and tap a bar or a day to see its punches.
+        </p>
+        <p>
+          Clock Rings Pro adds Compare to Previous Period, pay and deduction charts, time by
+          operation, and exports: a PDF with an optional password, or a Daily Summary CSV.
+        </p>
+        <p>
+          Year in Review puts your tours, hours, overtime, and leave on one card to share.
+        </p>
+        </div>
+      </details>
+      <details class="feature">
+        <summary><h3>Pay, on your terms</h3><span>Gross and take-home estimates from your own rates.</span></summary>
+        <div class="feature-detail">
+        <p>
+          You enter your own rates — base, overtime, penalty OT, night differential, Sunday
+          premium, holidays and leave — and Clock Rings estimates your gross pay from the hours
+          you track, plus your estimated take-home (net) pay once you add your deductions.
+          It'll give you a heads-up before you cross 8, 10, or 40 hours into overtime, and a
+          reminder if you look like you forgot to clock out — so nothing sneaks up on you.
+        </p>
+        <p>
+          Offered extra hours or a day off? Should I Take the Overtime? shows the added pay,
+          your estimated take-home, and when penalty begins. It's part of Clock Rings Pro.
+        </p>
+        <p>
+          Five-Minute Leeway credits a tour that lands within 5 minutes of schedule as a full tour
+          for full-time and part-time regular employees, so 7h55m counts as 8.00. Your actual time
+          still shows on the Timecard, and you can turn it off if you're paid on actual rings.
+        </p>
+        </div>
+      </details>
+      <details class="feature">
+        <summary><h3>Make sure your paycheck is right</h3><span>Check your pay, compare your stub, and document a dispute.</span></summary>
+        <div class="feature-detail">
+        <p>
+          Paste in your Earnings Statement and Clock Rings reconciles it against what it
+          tracked — hours, pay, deductions, and leave balances, side by side — entirely on
+          your device. Nothing is ever uploaded. Your first Earnings Statement Compare is free.
+        </p>
+        <p>
+          Paycheck Check tells you on payday whether your pay matches the hours you worked and,
+          if it's short, by how much. Reconcile with Virtual Timecard finds any day where your
+          records and the official ones disagree. If something's off, Pay Dispute Packet puts
+          your punches, the timecard's hours, the difference, and your notes on one page for a
+          supervisor or steward. These are part of Clock Rings Pro.
+        </p>
+        </div>
+      </details>
+      <details class="feature">
+        <summary><h3>Track by operation</h3><span>TACS operation numbers and a searchable M-32, Appendix A.</span></summary>
+        <div class="feature-detail">
+        <p>
+          Clock your tour against TACS operation numbers and move between operations mid-shift,
+          then see exactly where your hours went in the Operations Report. Not sure what an
+          operation covers? Look it up — the full text of USPS Handbook M-32, Appendix A is
+          built in, searchable by number, by title, or by any word in the wording.
+        </p>
+        </div>
+      </details>
+      <details class="feature">
+        <summary><h3>Leave, time off &amp; retirement</h3><span>Balances, alarms that know your days off, and a plan for your last day.</span></summary>
+        <div class="feature-detail">
+        <p>
+          Track annual leave, sick leave, and holidays with running balances, and set alarms
+          to pause themselves automatically on days off, holidays, and approved leave, so
+          nothing buzzes when you're not working. Once an alarm starts ringing it keeps ringing
+          until you stop it, and your alarm list stays put and in sync across every device you
+          use. A Dashboard card counts down to your retirement eligibility date — down to the
+          exact day — and shows what your unused annual and sick leave would be worth if you
+          cashed it out.
+        </p>
+        <p>
+          Leave shows your projected annual leave at year end and warns you if any would be lost.
+          The Retirement page recommends a date, shows the reasons, and lists others to consider,
+          with a plain guide to USPS retirement ages and how a pension is calculated. Dates and
+          amounts are estimates, so confirm them with HR before you file.
+        </p>
+        <p>
+          Retirement Planner works backward from the date you pick to show when your sick leave,
+          and annual leave if you add it, would need to start. It counts work days, skips holidays,
+          and can include leave you'll keep earning. Prefer to count only the days you'd actually
+          work? Turn on Count Working Days Only and the countdown skips days off and holidays.
+        </p>
+        <p>
+          Best Days Off finds the days that stretch a holiday furthest, like the Friday after
+          Thanksgiving for four days off. Tap one to plan it.
+        </p>
+        </div>
+      </details>
+      <details class="feature">
+        <summary><h3>Shared Status</h3><span>Let people know when you're working, at lunch, or off.</span></summary>
+        <div class="feature-detail">
+        <p>
+          Invite people with a private link and they can see whether you're working, on lunch, or
+          off. They never see your punches, pay, or location, and you can see who follows you and
+          remove anyone at any time.
+        </p>
+        <p>
+          Follow someone who invites you and you can get a notification when they punch, or pin
+          their status to your Lock Screen and Dynamic Island. It's on Apple Watch too, with its
+          own page and complication. Following is free; sharing your own status is part of Pro.
+        </p>
+        </div>
+      </details>
+      <details class="feature">
+        <summary><h3>Glances</h3><span>Live chips for what matters now, right on your Dashboard.</span></summary>
+        <div class="feature-detail">
+        <p>
+          Live chips across your Dashboard show what matters at a glance: time remaining,
+          your next alarm, lunch, payday, leave balances, days to retirement, and the people
+          you follow. Tap a chip to open its screen, or tap Edit to choose and order them.
+          Move or hide the row any time in Dashboard Settings.
+        </p>
+        </div>
+      </details>
+      <details class="feature">
+        <summary><h3>Everywhere you need it</h3><span>Apple Watch, widgets, Live Activities, CarPlay, Siri, and Shortcuts.</span></summary>
+        <div class="feature-detail">
+        <p>
+          Punch right from your Apple Watch, home screen widgets, or Lock Screen — synced
+          across iPhone, iPad, and Watch via Live Activities that follow you to the Dynamic
+          Island and CarPlay too. One Clock Rings widget covers every size — a Single Clock
+          that fills the space, One Clock + 3 Panels, or a Custom layout where each corner
+          picks its own clock face and content, and an Hours This Week option shows your week
+          building up, with a matching This Week page on Apple Watch. Ask Siri your hours, pay, or pay period by
+          voice, or run any of 25 Shortcuts actions. Leave and holidays can sync straight to
+          Apple Calendar, with a one-time .ics export if you'd rather import them by hand, and
+          the Dashboard gives you your pay period at a glance.
+        </p>
+        <p>
+          Keep it private with App Lock, which keeps your place when you come back to the app.
+          Siri and Shortcuts ask you to unlock your iPhone before showing pay, hours, or leave,
+          and toolbar buttons follow your theme color throughout. Lunch Start adjusts in single
+          steps of 0.05 hour or 5 minutes.
+        </p>
+        </div>
+      </details>
+      <details class="feature">
+        <summary><h3>Made for iPhone Duo</h3><span>Two panes unfolded, one familiar screen folded.</span></summary>
+        <div class="feature-detail">
+        <p>
+          Clock Rings takes full advantage of iPhone Duo and other large, foldable screens.
+          Unfold it and the app opens into a spacious two-pane layout, with your clocks and the
+          screen you're working in side by side; fold it shut and you're back to the familiar
+          single-screen Clock Rings, with a side tab bar when unfolded. Open it in two windows at once and each one works on its
+          own, and everything you've set up carries across the fold without missing a beat.
+        </p>
+        </div>
+      </details>
+      <details class="feature">
+        <summary><h3>Fixing mistakes</h3><span>Backdate, edit, undo, and restore.</span></summary>
+        <div class="feature-detail">
+        <p>
+          Forgot to clock in? Start a tour at a custom or backdated time. Made a punch mistake?
+          Edit or backfill it after the fact, bulk-edit your Punch History (multi-select, delete,
+          duplicate a day), or adjust just today's schedule without touching your Weekly Plan.
+          A 5-second undo toast has your back if you delete something you didn't mean to, and
+          Backup &amp; Restore keeps a copy of everything if you ever need to start over. Worked
+          time stays accurate too — even if a tour ends up with two clock-outs, Clock Rings uses
+          the later one instead of shorting your hours.
+        </p>
+        <p>
+          An optional Punch Reminder at Work nudges you if you arrive or leave without punching.
+          It's off by default, and your location stays on your device.
+        </p>
+        </div>
+      </details>
+      <details class="feature">
+        <summary><h3>A themed look</h3><span>Your accent color on every card, in Light and Dark.</span></summary>
+        <div class="feature-detail">
+        <p>
+          Every card takes on your accent color — outlined and softly tinted, the same way in
+          Light and Dark. Light Mode finally matches the richer look Dark always had, and a
+          Section Borders switch in Settings lets you turn the outlines off if you'd rather
+          keep things plain.
+        </p>
+        </div>
+      </details>
+      <details class="feature">
+        <summary><h3>Built for accessibility</h3><span>Large text, VoiceOver, and more, throughout the app.</span></summary>
+        <div class="feature-detail">
+        <p>
+          At the largest accessibility text sizes, the Clock screen and Dashboard reflow into
+          a single readable column that scrolls, instead of truncating readings or pushing
+          buttons off the screen. VoiceOver reads every clock face properly and speaks each
+          punch out loud as it happens, with Magic Tap support for quickly starting or ending
+          your tour. Differentiate Without Color turns the Leave calendar's dots into distinct
+          shapes, and Reduce Transparency, Increase Contrast, and Bold Text are all honored
+          throughout the app.
+        </p>
+        </div>
+      </details>
+      <details class="feature">
+        <summary><h3>Speaks your language</h3><span>Fully bilingual in English and Spanish.</span></summary>
+        <div class="feature-detail">
+        <p>
+          Clock Rings is fully bilingual — English and Spanish, including the in-app Help,
+          your widgets, your Apple Watch, and Live Activities. Switch it right from the
+          Welcome tour or from Settings, or just let it follow your iPhone's own language.
+          Postal terms like Tour, Punch, and Operations stay in English on purpose, and the
+          decimal clock always keeps its period, in every language.
+        </p>
+        </div>
+      </details>
+    </section>
 
-    <h2>A themed look</h2>
-    <p>
-      Every card takes on your accent color — outlined and softly tinted, the same way in
-      Light and Dark. Light Mode finally matches the richer look Dark always had, and a
-      Section Borders switch in Settings lets you turn the outlines off if you'd rather
-      keep things plain.
-    </p>
+    <section id="pricing">
+      <h2>Free vs. Clock Rings Pro</h2>
+      <p>
+        Clock Rings' core stays free, forever — both clock faces, punching your whole tour,
+        widgets and the Apple Watch app, Live Activities, alarms and Quiet Days, Timecard and
+        Punch History, Insights, Year in Review, your Weekly Plan, Backup &amp; Restore, full accessibility, and Spanish.
+      </p>
+      <p>
+        Clock Rings Pro is a one-time $9.99 unlock — no subscription — for the tools worth
+        paying for once they catch a payroll error or save you a punch:
+      </p>
 
-    <h2>On autopilot</h2>
-    <p>
-      Auto Clock Rings punches your tour for you — Begin Tour, Out and In for lunch, End
-      Tour — right at the times your Work Schedule says you're on the clock. You can still
-      punch manually any time you need to; autopilot just has your back on an ordinary day.
-      It catches up any missed punches at their scheduled times, and Recent Activity
-      (Settings &rsaquo; Work Schedule) shows exactly what it did and why.
-    </p>
+      <div class="cards">
+        <div class="card">
+          <h3>Autopilot</h3>
+          <p>Let Clock Rings punch for you.</p>
+          <ul>
+            <li>Auto Clock Rings — punches Begin Tour, lunch, and End Tour automatically at your scheduled times</li>
+          </ul>
+        </div>
 
-    <h2>Glances</h2>
-    <p>
-      Live chips across your Dashboard show what matters at a glance: time remaining,
-      your next alarm, lunch, payday, leave balances, days to retirement, and the people
-      you follow. Tap a chip to open its screen, or tap Edit to choose and order them.
-      Move or hide the row any time in Dashboard Settings.
-    </p>
+        <div class="card">
+          <h3>Know your paycheck</h3>
+          <p>The payroll power tools.</p>
+          <ul>
+            <li>Pay Estimate — your gross pay, from your own rates</li>
+            <li>Deductions — your estimated take-home (net) pay</li>
+            <li>Should I Take the Overtime? — added pay, take-home, and when penalty begins</li>
+            <li>Paycheck Check — does your pay match the hours you worked?</li>
+            <li>Earnings Statement Compare — reconcile your pay stub against what you tracked (your first one is free)</li>
+            <li>Reconcile with Virtual Timecard — check against your USPS Virtual Timecard</li>
+            <li>Pay Dispute Packet — the difference, documented on one page</li>
+            <li>Insights extras — compare periods, pay charts, and PDF or CSV export</li>
+          </ul>
+        </div>
 
-    <h2>Pay, on your terms</h2>
-    <p>
-      You enter your own rates — base, overtime, penalty OT, night differential, Sunday
-      premium, holidays and leave — and Clock Rings estimates your gross pay from the hours
-      you track, plus your estimated take-home (net) pay once you add your deductions.
-      It'll give you a heads-up before you cross 8, 10, or 40 hours into overtime, and a
-      reminder if you look like you forgot to clock out — so nothing sneaks up on you.
-    </p>
+        <div class="card">
+          <h3>Operations</h3>
+          <p>Track and look up your tour's operation numbers.</p>
+          <ul>
+            <li>Operations tracking — TACS operation numbers, moves, and the Operations Report</li>
+            <li>USPS Handbook M-32, Appendix A — the full text, searchable</li>
+          </ul>
+        </div>
 
-    <h2>Check it against your pay stub</h2>
-    <p>
-      Paste in your Earnings Statement and Clock Rings reconciles it against what it
-      tracked — hours, pay, deductions, and leave balances, side by side — entirely on
-      your device. Nothing is ever uploaded.
-    </p>
-
-    <h2>Track by operation</h2>
-    <p>
-      Clock your tour against TACS operation numbers and move between operations mid-shift,
-      then see exactly where your hours went in the Operations Report. Not sure what an
-      operation covers? Look it up — the full text of USPS Handbook M-32, Appendix A is
-      built in, searchable by number, by title, or by any word in the wording.
-    </p>
-
-    <h2>Leave, time off &amp; retirement</h2>
-    <p>
-      Track annual leave, sick leave, and holidays with running balances, and set alarms
-      to pause themselves automatically on days off, holidays, and approved leave, so
-      nothing buzzes when you're not working. Once an alarm starts ringing it keeps ringing
-      until you stop it, and your alarm list stays put and in sync across every device you
-      use. A Dashboard card counts down to your retirement eligibility date — down to the
-      exact day — and shows what your unused annual and sick leave would be worth if you
-      cashed it out.
-    </p>
-
-    <h2>Everywhere you need it</h2>
-    <p>
-      Punch right from your Apple Watch, home screen widgets, or Lock Screen — synced
-      across iPhone, iPad, and Watch via Live Activities that follow you to the Dynamic
-      Island and CarPlay too. One Clock Rings widget covers every size — a Single Clock
-      that fills the space, One Clock + 3 Panels, or a Custom layout where each corner
-      picks its own clock face and content. Ask Siri your hours, pay, or pay period by
-      voice, or run any of 25 Shortcuts actions. Leave and holidays can sync straight to
-      Apple Calendar, with a one-time .ics export if you'd rather import them by hand, and
-      the Dashboard gives you your pay period at a glance.
-    </p>
-    <p>
-      Keep it private with App Lock, which keeps your place when you come back to the app.
-      Siri and Shortcuts ask you to unlock your iPhone before showing pay, hours, or leave,
-      and toolbar buttons follow your theme color throughout. Lunch Start adjusts in single
-      steps of 0.05 hour or 5 minutes.
-    </p>
-
-    <h2>Made for iPhone Duo</h2>
-    <p>
-      Clock Rings takes full advantage of iPhone Duo and other large, foldable screens.
-      Unfold it and the app opens into a spacious two-pane layout, with your clocks and the
-      screen you're working in side by side; fold it shut and you're back to the familiar
-      single-screen Clock Rings, with a side tab bar when unfolded. Open it in two windows at once and each one works on its
-      own, and everything you've set up carries across the fold without missing a beat.
-    </p>
-
-    <h2>Speaks your language</h2>
-    <p>
-      Clock Rings is fully bilingual — English and Spanish, including the in-app Help,
-      your widgets, your Apple Watch, and Live Activities. Switch it right from the
-      Welcome tour or from Settings, or just let it follow your iPhone's own language.
-      Postal terms like Tour, Punch, and Operations stay in English on purpose, and the
-      decimal clock always keeps its period, in every language.
-    </p>
-
-    <h2>Built for accessibility</h2>
-    <p>
-      At the largest accessibility text sizes, the Clock screen and Dashboard reflow into
-      a single readable column that scrolls, instead of truncating readings or pushing
-      buttons off the screen. VoiceOver reads every clock face properly and speaks each
-      punch out loud as it happens, with Magic Tap support for quickly starting or ending
-      your tour. Differentiate Without Color turns the Leave calendar's dots into distinct
-      shapes, and Reduce Transparency, Increase Contrast, and Bold Text are all honored
-      throughout the app.
-    </p>
-
-    <h2>Fixing mistakes</h2>
-    <p>
-      Forgot to clock in? Start a tour at a custom or backdated time. Made a punch mistake?
-      Edit or backfill it after the fact, bulk-edit your Punch History (multi-select, delete,
-      duplicate a day), or adjust just today's schedule without touching your Weekly Plan.
-      A 5-second undo toast has your back if you delete something you didn't mean to, and
-      Backup &amp; Restore keeps a copy of everything if you ever need to start over. Worked
-      time stays accurate too — even if a tour ends up with two clock-outs, Clock Rings uses
-      the later one instead of shorting your hours.
-    </p>
-
-    <h2>Free vs. Clock Rings Pro</h2>
-    <p>
-      Clock Rings' core stays free, forever — both clock faces, punching your whole tour,
-      widgets and the Apple Watch app, Live Activities, alarms and Quiet Days, Timecard and
-      Punch History, your Weekly Plan, Backup &amp; Restore, full accessibility, and Spanish.
-    </p>
-    <p>
-      Clock Rings Pro is a one-time $9.99 unlock — no subscription — for the tools worth
-      paying for once they catch a payroll error or save you a punch:
-    </p>
-
-    <div class="cards">
-      <div class="card">
-        <h3>Autopilot</h3>
-        <p>Let Clock Rings punch for you.</p>
-        <ul>
-          <li>Auto Clock Rings — punches Begin Tour, lunch, and End Tour automatically at your scheduled times</li>
-        </ul>
+        <div class="card">
+          <h3>Shared Status</h3>
+          <p>Let family or coworkers know when you're off.</p>
+          <ul>
+            <li>Share your status by private link — following other people stays free</li>
+          </ul>
+        </div>
       </div>
 
-      <div class="card">
-        <h3>Know your paycheck</h3>
-        <p>The payroll power tools.</p>
-        <ul>
-          <li>Pay Estimate — your gross pay, from your own rates</li>
-          <li>Deductions — your estimated take-home (net) pay</li>
-          <li>Earnings Statement Compare — reconcile your pay stub against what you tracked</li>
-          <li>Reconcile with Virtual Timecard — check against your USPS Virtual Timecard</li>
-          <li>Advanced Reports export — PDF and CSV, not just on-screen totals</li>
-        </ul>
+      <p style="margin-top: 24px;">
+        <strong>Longtime users are grandfathered in free</strong> — if you had Clock Rings
+        before Pro launched, everything you had is unlocked for you automatically.
+      </p>
+    </section>
+
+    <section id="download">
+      <h2>Get Clock Rings</h2>
+      <div class="get-grid">
+        <div class="card">
+          <h3>On the App Store</h3>
+          <p>Scan with your iPhone or iPad camera to download Clock Rings.</p>
+          <a class="qr-themed" href="https://apps.apple.com/app/id6778179121" target="_blank" rel="noopener" aria-label="Download Clock Rings on the App Store">
+            <img class="qr-light" src="/products/qr/clockrings-appstore-light.png" alt="QR code: Download Clock Rings on the App Store" width="200" height="200">
+            <img class="qr-dark" src="/products/qr/clockrings-appstore-dark.png" alt="" width="200" height="200">
+          </a>
+          <a class="button" href="https://apps.apple.com/app/id6778179121" target="_blank" rel="noopener">View on the App Store</a>
+        </div>
+        <div class="card">
+          <h3>Try the next update early</h3>
+          <p>Beta builds go out on TestFlight first: new features sooner, in exchange for the occasional rough edge.</p>
+          <a class="qr-themed" href="https://testflight.apple.com/join/C6dqJfXh" target="_blank" rel="noopener" aria-label="Join the Clock Rings TestFlight beta">
+            <img class="qr-light" src="/products/qr/clockrings-testflight-light.png" alt="QR code: Join the Clock Rings TestFlight beta" width="200" height="200">
+            <img class="qr-dark" src="/products/qr/clockrings-testflight-dark.png" alt="" width="200" height="200">
+          </a>
+          <a class="button secondary" href="https://testflight.apple.com/join/C6dqJfXh" target="_blank" rel="noopener">Join the TestFlight Beta</a>
+        </div>
       </div>
-
-      <div class="card">
-        <h3>Operations</h3>
-        <p>Track and look up your tour's operation numbers.</p>
-        <ul>
-          <li>Operations tracking — TACS operation numbers, moves, and the Operations Report</li>
-          <li>USPS Handbook M-32, Appendix A — the full text, searchable</li>
-        </ul>
-      </div>
-    </div>
-
-    <p style="margin-top: 24px;">
-      <strong>Longtime users are grandfathered in free</strong> — if you had Clock Rings
-      before Pro launched, everything you had is unlocked for you automatically.
-    </p>
-
-    <h2 class="beta-callout">Get Clock Rings on the App Store</h2>
-    <div class="beta-callout">
-      <p>Scan with your iPhone or iPad camera to download Clock Rings.</p>
-      <a class="qr-themed" href="https://apps.apple.com/app/id6778179121" target="_blank" rel="noopener" aria-label="Download Clock Rings on the App Store">
-        <img class="qr-light" src="/products/qr/clockrings-appstore-light.png" alt="QR code: Download Clock Rings on the App Store" width="200" height="200">
-        <img class="qr-dark" src="/products/qr/clockrings-appstore-dark.png" alt="" width="200" height="200">
-      </a>
-      <p>
-        <a class="button" href="https://apps.apple.com/app/id6778179121" target="_blank" rel="noopener">View on the App Store</a>
+      <p style="text-align: center; margin-top: 24px;">
+        <a class="button secondary" href="/products/clockrings-flyer.pdf" target="_blank" rel="noopener">Download the Flyer (PDF)</a>
       </p>
-    </div>
+    </section>
 
-    <h2 class="beta-callout">Try the next update early</h2>
-    <div class="beta-callout">
+    <section id="privacy">
+      <h2>Privacy</h2>
       <p>
-        Beta builds go out on TestFlight before they reach the App Store — new
-        features first, in exchange for the occasional rough edge.
+        No accounts, no ads, no tracking. Your data stays on your device and in your own
+        private iCloud — Eric never sees it, and it's completely free to download.
       </p>
-      <a class="qr-themed" href="https://testflight.apple.com/join/C6dqJfXh" target="_blank" rel="noopener" aria-label="Join the Clock Rings TestFlight beta">
-        <img class="qr-light" src="/products/qr/clockrings-testflight-light.png" alt="QR code: Join the Clock Rings TestFlight beta" width="200" height="200">
-        <img class="qr-dark" src="/products/qr/clockrings-testflight-dark.png" alt="" width="200" height="200">
-      </a>
-      <p>
-        <a class="button secondary" href="https://testflight.apple.com/join/C6dqJfXh" target="_blank" rel="noopener">Join the TestFlight Beta</a>
-      </p>
-    </div>
 
-    <h2>Privacy</h2>
-    <p>
-      No accounts, no ads, no tracking. Your data stays on your device and in your own
-      private iCloud — Eric never sees it, and it's completely free to download.
-    </p>
-
-    <p style="text-align: center;">
-      <a class="button" href="https://apps.apple.com/app/id6778179121" target="_blank" rel="noopener">View on the App Store</a>
-    </p>
-
-    <p style="text-align: center;">
-      <a class="button secondary" href="/products/clockrings-flyer.pdf" target="_blank" rel="noopener">Download the Flyer (PDF)</a>
-    </p>
+    </section>
 
   </main>
 
