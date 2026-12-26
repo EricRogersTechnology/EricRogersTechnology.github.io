@@ -27,10 +27,15 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          if git diff --quiet; then
+          # The script can change index.html, blog/index.html and add new
+          # blog/video-*.html posts. Stage all of them (including untracked
+          # files) before checking, so a run that only touches blog/ still
+          # commits instead of failing on an empty commit.
+          git add -A index.html blog
+          if git diff --cached --quiet; then
             echo "No changes to commit"
           else
-            git add index.html
             git commit -m "Update YouTube section with latest video"
+            git pull --rebase
             git push
           fi
