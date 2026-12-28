@@ -566,6 +566,28 @@
     "w": 1206
    }
   ],
+  "mac": [
+   {
+    "h": 1800,
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/00/95/a9/0095a99d-85cd-1ebf-e13e-395ebfcda0af/01-radio.png/{w}x{h}{c}.{f}",
+    "w": 2880
+   },
+   {
+    "h": 1800,
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/87/4b/f3/874bf394-9ad6-face-f77e-7a4652aae554/02-hamclock.png/{w}x{h}{c}.{f}",
+    "w": 2880
+   },
+   {
+    "h": 1800,
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/ae/32/96/ae32969a-ab55-6726-ec1f-5cc5b1ffcbd3/03-memories.png/{w}x{h}{c}.{f}",
+    "w": 2880
+   },
+   {
+    "h": 1800,
+    "url": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/74/8d/9e/748d9ed1-47a1-0f86-bbe8-053af190ed68/04-logbook.png/{w}x{h}{c}.{f}",
+    "w": 2880
+   }
+  ],
   "tv": [
    {
     "h": 2160,
