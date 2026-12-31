@@ -79,7 +79,8 @@ footer {
 
 .topbar-links {
   display: flex;
-  gap: 24px;
+  gap: 18px;
+  white-space: nowrap;
 }
 
 .topbar-links a {
@@ -145,7 +146,8 @@ footer {
   transform: rotate(-45deg);
 }
 
-@media (max-width: 700px) {
+/* Ten links need about 900px, so narrower windows get the menu button */
+@media (max-width: 920px) {
   .menu-toggle {
     display: block;
   }
