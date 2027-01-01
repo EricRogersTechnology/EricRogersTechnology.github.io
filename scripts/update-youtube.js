@@ -193,7 +193,7 @@ const SHARED_HEAD = (title, description) => `<!DOCTYPE html>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&display=swap">
-  <link rel="stylesheet" href="/style.css?v=11">
+  <link rel="stylesheet" href="/style.css?v=12">
   <link href="https://assets.calendly.com/assets/external/widget.css" rel="stylesheet">
 </head>
 <body>
@@ -216,6 +216,7 @@ const SHARED_HEAD = (title, description) => `<!DOCTYPE html>
         <a href="/Merit">Merit</a>
         <a href="/Orbit">Orbit</a>
         <a href="/Waveline">Waveline</a>
+        <a href="/Afterwatch">Afterwatch</a>
         <a href="/#youtube">YouTube</a>
         <a href="/blog/">Blog</a>
         <a href="/contact/">Contact</a>
