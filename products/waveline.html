@@ -96,31 +96,32 @@
 
     <section id="whats-new">
       <h2>What&rsquo;s new</h2>
-      <p class="lede">Highlights from the November and December 2026 updates.</p>
+      <p>Version 2027.01.15 is out for iPhone, iPad, Apple Watch and Apple TV. The Mac update is waiting for Apple&rsquo;s review.</p>
+      <p class="lede">Highlights of version 2027.01.15, the biggest Waveline update yet.</p>
       <div class="news-grid">
         <div>
-          <h3>Decodes on the map</h3>
-          <p>Country flags, and a map that starts on your home area. Share what you decode as CSV.</p>
+          <h3>Decode all night</h3>
+          <p>Set a stop time and go to bed. In the morning, a Decoding Report shows your farthest station, new countries and busiest hours.</p>
         </div>
         <div>
-          <h3>Quick Tune does more</h3>
-          <p>Set buttons for pagers and ACARS by region. One tap starts listening.</p>
+          <h3>Aircraft and ships</h3>
+          <p>With an RTL-SDR, tap one on the map for its details, follow it, and keep a Watch List with alerts.</p>
         </div>
         <div>
-          <h3>Your calendar, both ways</h3>
-          <p>Add your own events and keep them in sync with Calendar.</p>
+          <h3>My Map</h3>
+          <p>Repeaters, airports, NOAA Weather Radio, shortwave on now, storm radar and your own pins on one map.</p>
         </div>
         <div>
-          <h3>Hotspot</h3>
-          <p>See your hotspot on the Waveline page and the Station Clock, with newer WPSD dashboards supported.</p>
+          <h3>Decoding Now</h3>
+          <p>Watch one device decode, live, from your other Apple devices on the same network.</p>
         </div>
         <div>
-          <h3>Station Clock panels</h3>
-          <p>New panels for your hotspot, emergency readiness and listening.</p>
+          <h3>Digital Voice (Beta)</h3>
+          <p>Listen to YSF, P25 and M17 reflectors over the internet.</p>
         </div>
         <div>
-          <h3>Ready for an emergency</h3>
-          <p>Seven new Ready.gov drills, and more control over offline downloads.</p>
+          <h3>Internet Radio</h3>
+          <p>Search by city, see the songs you heard, and wake to a station.</p>
         </div>
       </div>
     </section>
@@ -129,12 +130,13 @@
       <h2>What you need</h2>
       <p>
         Waveline is a remote control for software-defined radio receivers. It contains no radio and
-        can&rsquo;t receive anything on its own. It connects in one of two ways:
+        can&rsquo;t receive radio signals on its own. It connects in one of three ways:
       </p>
       <ul>
         <li><strong>Straight to an SDRplay nRSP-ST</strong> &mdash; firmware 1.0.23 or later, on your network. No computer needed, encrypted, using the radio&rsquo;s own login</li>
         <li><strong>Through SDRconnect</strong> &mdash; the app or the headless server on a Mac, PC or Raspberry Pi running an SDRplay receiver such as the nRSP-ST, RSPdx or RSP1B</li>
-        <li><strong>Find on This Network</strong> &mdash; locates receivers and SDRconnect for you, so there are no IP addresses to type</li>
+        <li><strong>To an RTL-SDR</strong> &mdash; a dongle on a computer or Raspberry Pi running the free rtl_tcp server. Aircraft (ADS-B) need this one, and it&rsquo;s the best choice for ships (AIS)</li>
+        <li><strong>Find on This Network</strong> &mdash; locates receivers for you, so there are usually no IP addresses to type</li>
         <li><strong>Away from home</strong> &mdash; works over a private VPN such as Tailscale, with one saved entry for home and away</li>
       </ul>
 
@@ -159,6 +161,7 @@
           <li><strong>Listening tools</strong> &mdash; rewind the last 2 minutes, a sleep timer, noise reduction, notch filter, bass and treble, and a leveler</li>
           <li><strong>Quick Tune</strong> &mdash; up to ten programmable buttons on the main screen, in sets you can switch and edit, including pagers and ACARS by region; tap one and it starts listening</li>
           <li><strong>View Modes and Identify Signal</strong> &mdash; save layouts, switch them by band, and get suggestions for what you&rsquo;re hearing</li>
+          <li><strong>What Can I Hear Now?</strong> &mdash; good things to tune to right now, each with its reason and one tap</li>
         </ul>
         </div>
       </details>
@@ -167,11 +170,12 @@
         <div class="feature-detail">
         <ul>
           <li><strong>Memories and banks</strong> &mdash; icons, favorites, and your own order or A to Z</li>
-          <li><strong>Bank Library</strong> &mdash; 16 ready-made US banks, from NOAA weather and airband to marine, ham calling channels and time stations</li>
+          <li><strong>Bank Library</strong> &mdash; ready-made banks, from NOAA weather and airband to marine, ham calling channels and time stations</li>
           <li><strong>Find Local Channels</strong> &mdash; search the bands where you are and save the local stations as banks</li>
           <li><strong>Bring your lists</strong> &mdash; import from CHIRP, RadioReference, SDR++, SDR# or CSV, then export, share and print a channel book</li>
           <li><strong>Scanner</strong> &mdash; memories, banks or Quick Tune, with priority channel, skip, hit log, Spectrum Assist, alerts and optional recording of every hit</li>
-          <li><strong>Emergency &amp; Prepper</strong> &mdash; channels to listen to in an emergency, with ready-made banks, Ready.gov drills and control over what you download for offline use</li>
+          <li><strong>Tone Squelch</strong> &mdash; give a repeater its CTCSS tone or DCS code and hear only signals that carry it</li>
+          <li><strong>Emergency &amp; Preparedness Center</strong> &mdash; channels to listen to, check-ins, a calling tree, ICS-213 and ICS-214 forms, a family plan, go-kits, hazards and Ready.gov drills</li>
         </ul>
         </div>
       </details>
@@ -179,7 +183,11 @@
         <summary><h3>Decode and record</h3><span>FT8, APRS, pagers, Morse and more.</span></summary>
         <div class="feature-detail">
         <ul>
-          <li><strong>Digital decoders</strong> &mdash; FT8, APRS, POCSAG pagers, RTTY, NAVTEX, ACARS, SSTV pictures and weather fax</li>
+          <li><strong>Digital decoders</strong> &mdash; FT8, FT4, WSPR, JS8, PSK31, RTTY, APRS, POCSAG pagers, NAVTEX, ACARS, SAME weather alerts, SSTV pictures and weather fax, with FT2 in beta</li>
+          <li><strong>Aircraft and ships</strong> &mdash; ADS-B from an RTL-SDR, and AIS, best with an RTL-SDR, on a map</li>
+          <li><strong>Overnight decoding</strong> &mdash; runs until the time you set, with a Decoding Report in the morning</li>
+          <li><strong>Decode Alerts</strong> &mdash; a notification for a call sign, a new country, a ship, a weather alert and more</li>
+          <li><strong>PSK Reporter</strong> &mdash; share the stations you hear, if you turn it on</li>
           <li><strong>CW decoder</strong> &mdash; finds the tone and speed for you</li>
           <li><strong>Tones</strong> &mdash; see CTCSS, DCS and DTMF</li>
           <li><strong>Live Transcript</strong> &mdash; speech to text on your device</li>
@@ -197,6 +205,7 @@
           <li><strong>Awards progress</strong> &mdash; DXCC, Worked All States, continents and zones, VUCC, grids, parks and summits</li>
           <li><strong>Contests and reports</strong> &mdash; serials, dupe checks and Cabrillo export, with reports as PDF, CSV and ADIF, and ADIF import</li>
           <li><strong>Listening report</strong> &mdash; your listening, in a report of its own</li>
+          <li><strong>Confirmations and satellites</strong> &mdash; LoTW and eQSL confirmations, a log map and a Satellite Log</li>
         </ul>
         </div>
       </details>
@@ -205,13 +214,25 @@
         <div class="feature-detail">
         <ul>
           <li><strong>Station Clock</strong> &mdash; world map with the gray line, DX path, clocks, Sun and Moon, ID timer, and panels for your hotspot, emergency readiness and listening, in layouts you can arrange</li>
-          <li><strong>US weather</strong> &mdash; current temperature, forecast and alerts from the National Weather Service</li>
+          <li><strong>My Map</strong> &mdash; repeaters, airports, NOAA Weather Radio, shortwave on now, storm radar, range rings and your own pins</li>
+          <li><strong>Weather</strong> &mdash; US conditions, forecast and alerts from the National Weather Service, with alerts for Canada and Europe on My Map</li>
           <li><strong>What&rsquo;s on now</strong> &mdash; the shortwave schedule and Parks on the Air activator spots</li>
           <li><strong>Satellites</strong> &mdash; passes with Doppler tuning, sky charts and pass alerts</li>
           <li><strong>Conditions and events</strong> &mdash; HF band conditions, space weather, NCDXF beacons, contests and a calendar</li>
           <li><strong>Alarms</strong> &mdash; wake to radio sounds or your own CW message</li>
           <li><strong>Your own events</strong> &mdash; add custom events, with two-way calendar sync</li>
-          <li><strong>Hotspot</strong> &mdash; your hotspot on the Waveline page and Station Clock, with support for newer WPSD dashboards</li>
+          <li><strong>Hotspot</strong> &mdash; see what your Pi-Star or WPSD hotspot is doing, and link a room or talkgroup</li>
+        </ul>
+        </div>
+      </details>
+      <details class="feature">
+        <summary><h3>Transmit, if you&rsquo;re licensed</h3><span>Rig control and messages, through your own radio equipment.</span></summary>
+        <div class="feature-detail">
+        <ul>
+          <li><strong>Rig Control (new, testers wanted)</strong> &mdash; run a transceiver through Hamlib&rsquo;s free rigctld: frequency, mode, power, meters and push-to-talk. Transmit stays off until you turn it on and set your license class</li>
+          <li><strong>Waveline Bridge</strong> &mdash; with a Mac beside the radio, your iPhone hears the radio, talks through it, sends CW and works FT8</li>
+          <li><strong>Radio Messenger</strong> &mdash; APRS messages, and Meshtastic messages through your own node (no license needed for Meshtastic)</li>
+          <li><strong>Listen Only</strong> &mdash; one switch hides everything that transmits</li>
         </ul>
         </div>
       </details>
@@ -233,25 +254,26 @@
           <li><strong>iPhone and iPad</strong> &mdash; a large-waterfall iPad layout, keyboard shortcuts, and scroll-wheel or game-controller tuning</li>
           <li><strong>Mac</strong> &mdash; every sidebar feature, your theme on every page, and separate windows for spectrum, Station Clock, decoders and internet radio, plus Mac widgets</li>
           <li><strong>Apple Watch</strong> &mdash; a remote: turn the Digital Crown to tune, pick a memory or start a scan</li>
-          <li><strong>Apple TV</strong> &mdash; a big-screen listening post with spectrum and waterfall, Station Clock, What&rsquo;s On and POTA spots</li>
+          <li><strong>Apple TV</strong> &mdash; a big-screen listening post with spectrum and waterfall, Station Clock, Quick Tune and a Radio Wall of clocks and live decodes</li>
           <li><strong>CarPlay</strong> &mdash; Quick Tune, Memories, Scan and Radios, with steering-wheel buttons that step through memories</li>
           <li><strong>Siri, widgets and controls</strong> &mdash; say &ldquo;Waveline briefing&rdquo; or &ldquo;Waveline weather&rdquo;, plus widgets, Live Activities and Control Center</li>
           <li><strong>Make it yours</strong> &mdash; Light, Dark and a red Night mode that protects night vision, with accent colors and waterfall palettes</li>
           <li><strong>Accessible, in two languages</strong> &mdash; VoiceOver labels and Dynamic Type, in English and Spanish (Mexico)</li>
-          <li><strong>Backup and sync</strong> &mdash; one file backs up everything, and iCloud syncs memories, logbook, Quick Tune sets and the look</li>
+          <li><strong>Backup and sync</strong> &mdash; one file backs up everything, and iCloud syncs radios, memories, logbook, Quick Tune sets, alerts and the look (sync is part of Plus)</li>
         </ul>
         </div>
       </details>
       <details class="feature">
-        <summary><h3>Good to know</h3><span>What Waveline does not do.</span></summary>
+        <summary><h3>Good to know</h3><span>What it needs, and what it does not do.</span></summary>
         <div class="feature-detail">
         <ul>
-          <li><strong>Needs a receiver</strong> &mdash; an nRSP-ST on your network, or an SDRplay receiver with SDRconnect on a computer. RTL-SDR and other receivers aren&rsquo;t supported</li>
-          <li><strong>Listen only</strong> &mdash; no transmitting and no transceiver rig control</li>
-          <li><strong>Digital voice</strong> &mdash; DMR, P25, D-STAR, C4FM and NXDN can be tuned but not decoded</li>
+          <li><strong>Needs a receiver</strong> &mdash; an nRSP-ST on your network, an SDRplay receiver with SDRconnect on a computer, or an RTL-SDR with rtl_tcp. Other receivers aren&rsquo;t supported</li>
+          <li><strong>Transmitting needs your own radio</strong> &mdash; Waveline contains no radio. Rig Control works with transceivers Hamlib supports, and you need a license for the bands you use</li>
+          <li><strong>Digital voice</strong> &mdash; YSF, P25 and M17 reflectors play over the internet. Digital voice your receiver picks up over the air, such as DMR or D-STAR, can be tuned but not decoded</li>
           <li><strong>Recordings are audio</strong> &mdash; no IQ recording, and scheduled recordings run while Waveline is open or playing in the background</li>
-          <li><strong>Weather</strong> &mdash; weather and alerts are for the US only</li>
-          <li><strong>Watch, TV and CarPlay</strong> &mdash; they are remotes and companions; the iPhone, iPad or Mac does the connecting</li>
+          <li><strong>Aircraft alerts</strong> &mdash; they work while the aircraft page is open and decoding</li>
+          <li><strong>Weather</strong> &mdash; current conditions and the forecast are for the US only</li>
+          <li><strong>Watch and CarPlay</strong> &mdash; they are companions to the iPhone. The iPhone, iPad, Mac and Apple TV each connect to the receiver</li>
         </ul>
         </div>
       </details>
@@ -284,7 +306,8 @@
           <ul>
             <li>Unlimited memories and banks, the Bank Library, import, export and iCloud sync</li>
             <li>Advanced scanning, all decoders, Live Transcript and recording</li>
-            <li>Satellites, the full logbook, awards and statistics</li>
+            <li>Satellites, the full logbook, awards, statistics and My Map pins</li>
+            <li>Rig Control, Radio Messenger, the Emergency &amp; Preparedness Center and Decoding Now</li>
             <li>The full Station Clock, View Modes and themes</li>
             <li>More glances and Quick Tune rows, Study practice exams</li>
             <li>Widgets, Live Activities, Siri and Shortcuts</li>
