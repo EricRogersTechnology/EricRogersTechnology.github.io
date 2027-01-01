@@ -1,5 +1,6 @@
-"""The Wallet poster artwork is designed by hand: poster-source.png (1080 wide, with extra room at the bottom
-because Wallet covers the bottom ~25% of the card with a gray fade). This script resizes it into
+"""The Wallet poster artwork is designed by hand: poster-source.png (1080 wide, logo only).
+Wallet's poster layout always draws a band over the bottom ~25% of the card; the QR code lives there,
+from the "barcodes" entry in pass.json, so don't bake a QR code into the artwork. This script resizes it into
 src/background*.png and the header logo into src/logo*.png. Run from this folder."""
 from PIL import Image
 

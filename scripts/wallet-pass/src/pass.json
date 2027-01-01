@@ -6,13 +6,25 @@
   "organizationName": "Eric Rogers Technology",
   "description": "Eric Rogers Technology digital business card",
   "backgroundColor": "rgb(0, 0, 0)",
-  "foregroundColor": "rgb(0, 0, 0)",
-  "labelColor": "rgb(0, 0, 0)",
+  "foregroundColor": "rgb(255, 255, 255)",
+  "labelColor": "rgb(170, 170, 170)",
   "sharingProhibited": false,
-  "barcodes": [],
+  "barcodes": [
+    {
+      "format": "PKBarcodeFormatQR",
+      "message": "https://ericrogerstechnology.com/card/",
+      "messageEncoding": "iso-8859-1",
+      "altText": "Scan to save my contact"
+    }
+  ],
   "posterGeneric": {
     "headerFields": [],
-    "footerFields": [],
+    "footerFields": [
+      {
+        "key": "role",
+        "value": "Apple Developer · Home Automation · Tech Support"
+      }
+    ],
     "backFields": [
       {
         "key": "phone",
@@ -63,7 +75,13 @@
   },
   "generic": {
     "primaryFields": [],
-    "secondaryFields": [],
+    "secondaryFields": [
+      {
+        "key": "role",
+        "label": "Eric Rogers",
+        "value": "Apple Developer · Home Automation · Tech Support"
+      }
+    ],
     "auxiliaryFields": [],
     "backFields": [
       {
