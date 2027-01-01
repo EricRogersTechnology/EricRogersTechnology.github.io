@@ -216,7 +216,7 @@ const SHARED_HEAD = (title, description) => `<!DOCTYPE html>
         <a href="/Merit">Merit</a>
         <a href="/Orbit">Orbit</a>
         <a href="/Waveline">Waveline</a>
-        <a href="/Afterwatch">Afterwatch</a>
+        <a href="/Afterwatch.html">Afterwatch</a>
         <a href="/#youtube">YouTube</a>
         <a href="/blog/">Blog</a>
         <a href="/contact/">Contact</a>
