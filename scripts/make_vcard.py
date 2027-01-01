@@ -20,7 +20,6 @@ LINKS = [
     ('Merit (App Store)', 'https://apps.apple.com/app/id6790443097'),
     ('Orbit (App Store)', 'https://apps.apple.com/app/id6792591069'),
     ('Waveline (App Store)', 'https://apps.apple.com/app/id6837552897'),
-    ('Afterwatch (App Store)', 'https://apps.apple.com/app/idAPPSTORENUMBER'),
 ]
 
 def fold(line):
